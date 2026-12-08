@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Game</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .quiz-container {
+        background: white;
+        width: 100%;
+        max-width: 700px;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0,0,0,.2);
+    }
+
+    h1 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    .timer {
+        text-align: center;
+        font-size: 22px;
+        font-weight: bold;
+        color: #e63946;
+        margin-bottom: 20px;
+    }
+
+    .question {
+        font-size: 24px;
+        margin-bottom: 20px;
+        color: #222;
+    }
+
+    .options {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .option {
+        background: #f1f1f1;
+        border: none;
+        padding: 15px;
+        border-radius: 10px;
+        text-align: left;
+        cursor: pointer;
+        transition: .3s;
+        font-size: 16px;
+    }
+
+    .option:hover:not(:disabled) {
+        background: #dbe8ff;
+    }
+
+    .correct {
+        background: #4CAF50 !important;
+        color: white;
+    }
+
+    .wrong {
+        background: #d62828 !important;
+        color: white;
+    }
+
+    .info {
+        margin-top: 20px;
+        text-align: center;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    .hidden {
+        display: none;
+    }
+
+    .result {
+        text-align: center;
+    }
+
+    .result h2 {
+        margin-bottom: 15px;
+    }
+
+    .restart-btn {
+        margin-top: 20px;
+        padding: 12px 20px;
+        border: none;
+        background: #2a5298;
+        color: white;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    .restart-btn:hover {
+        background: #1e3c72;
+    }
+</style>
+</head>
+<body>
+
+<div class="quiz-container">
+
+    <h1>Quiz</h1>
+
+    <div id="quizArea">
+        <div class="timer">
+            Tempo: <span id="timer">20</span>s
+        </div>
+
+        <div class="question" id="question"></div>
+
+        <div class="options" id="options"></div>
+
+        <div class="info" id="info"></div>
+    </div>
+
+    <div class="result hidden" id="result">
+        <h2>Quiz Finalizado!</h2>
+        <p id="score"></p>
+        <button class="restart-btn" onclick="restartQuiz()">
+            Jogar Novamente
+        </button>
+    </div>
+
+</div>
+
+<script>
+// JSON DO QUIZ
+const quizData = [
+    {
+        pergunta: "Qual é a capital do Brasil?",
+        opcoes: [
+            "São Paulo",
+            "Brasília",
+            "Rio de Janeiro",
+            "Salvador"
+        ],
+        resposta: "Brasília"
+    },
+    {
+        pergunta: "Quanto é 5 + 7?",
+        opcoes: [
+            "10",
+            "11",
+            "12",
+            "13"
+        ],
+        resposta: "12"
+    },
+    {
+        pergunta: "Qual linguagem roda no navegador?",
+        opcoes: [
+            "Python",
+            "C++",
+            "JavaScript",
+            "Java"
+        ],
+        resposta: "JavaScript"
+    }
+];
+
+let currentQuestion = 0;
+let score = 0;
+let timeLeft = 20;
+let timer;
+
+const questionEl = document.getElementById("question");
+const optionsEl = document.getElementById("options");
+const timerEl = document.getElementById("timer");
+const infoEl = document.getElementById("info");
+
+function loadQuestion() {
+
+    clearInterval(timer);
+
+    infoEl.textContent = "";
+
+    const q = quizData[currentQuestion];
+
+    questionEl.textContent = q.pergunta;
+    optionsEl.innerHTML = "";
+
+    q.opcoes.forEach(opcao => {
+
+        const button = document.createElement("button");
+        button.classList.add("option");
+        button.textContent = opcao;
+
+        button.addEventListener("click", () => {
+            answerQuestion(opcao);
+        });
+
+        optionsEl.appendChild(button);
+    });
+
+    startTimer();
+}
+
+function startTimer() {
+
+    timeLeft = 20;
+    timerEl.textContent = timeLeft;
+
+    timer = setInterval(() => {
+
+        timeLeft--;
+        timerEl.textContent = timeLeft;
+
+        if (timeLeft <= 0) {
+
+            clearInterval(timer);
+            revealCorrectAnswer();
+        }
+
+    }, 1000);
+}
+
+function answerQuestion(selected) {
+
+    clearInterval(timer);
+
+    const question = quizData[currentQuestion];
+    const buttons = document.querySelectorAll(".option");
+
+    buttons.forEach(btn => {
+
+        btn.disabled = true;
+
+        if (btn.textContent === question.resposta) {
+            btn.classList.add("correct");
+        }
+
+        if (
+            btn.textContent === selected &&
+            selected !== question.resposta
+        ) {
+            btn.classList.add("wrong");
+        }
+    });
+
+    if (selected === question.resposta) {
+        score++;
+        infoEl.textContent = "✅ Resposta Correta!";
+    } else {
+        infoEl.textContent =
+            `❌ Resposta Errada! Correta: ${question.resposta}`;
+    }
+
+    setTimeout(nextQuestion, 2500);
+}
+
+function revealCorrectAnswer() {
+
+    const question = quizData[currentQuestion];
+    const buttons = document.querySelectorAll(".option");
+
+    buttons.forEach(btn => {
+
+        btn.disabled = true;
+
+        if (btn.textContent === question.resposta) {
+            btn.classList.add("correct");
+        }
+    });
+
+    infoEl.textContent =
+        `⏰ Tempo esgotado! Resposta correta: ${question.resposta}`;
+
+    setTimeout(nextQuestion, 3000);
+}
+
+function nextQuestion() {
+
+    currentQuestion++;
+
+    if (currentQuestion < quizData.length) {
+        loadQuestion();
+    } else {
+        showResult();
+    }
+}
+
+function showResult() {
+
+    document.getElementById("quizArea")
+        .classList.add("hidden");
+
+    document.getElementById("result")
+        .classList.remove("hidden");
+
+    document.getElementById("score").textContent =
+        `Você acertou ${score} de ${quizData.length} perguntas.`;
+}
+
+function restartQuiz() {
+
+    currentQuestion = 0;
+    score = 0;
+
+    document.getElementById("quizArea")
+        .classList.remove("hidden");
+
+    document.getElementById("result")
+        .classList.add("hidden");
+
+    loadQuestion();
+}
+
+loadQuestion();
+</script>
+
+</body>
+</html>

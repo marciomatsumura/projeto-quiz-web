@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teste de Vozes</title>
+
+<style>
+body{
+    font-family:Arial,sans-serif;
+    padding:20px;
+}
+
+select{
+    width:100%;
+    padding:10px;
+    font-size:16px;
+    margin-bottom:15px;
+}
+
+textarea{
+    width:100%;
+    height:100px;
+    margin-bottom:15px;
+}
+
+button{
+    padding:10px 20px;
+    font-size:16px;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<h1>🎙️ Testador de Vozes</h1>
+
+<select id="vozes"></select>
+
+<textarea id="texto">
+Olá, eu sou a voz utilizada no quiz.
+</textarea>
+
+<button id="ouvir">
+Ouvir Voz Selecionada
+</button>
+
+<script>
+
+let listaVozes = [];
+
+function carregarVozes() {
+
+    const select =
+        document.getElementById("vozes");
+
+    listaVozes =
+        speechSynthesis.getVoices();
+
+    select.innerHTML = "";
+
+    listaVozes.forEach((voz,index)=>{
+
+        const option =
+            document.createElement("option");
+
+        option.value = index;
+
+        option.textContent =
+            `${voz.name} (${voz.lang})`;
+
+        select.appendChild(option);
+    });
+
+    console.log(listaVozes);
+}
+
+speechSynthesis.onvoiceschanged =
+    carregarVozes;
+
+setTimeout(
+    carregarVozes,
+    1000
+);
+
+document
+    .getElementById("ouvir")
+    .addEventListener("click", () => {
+
+        const indice =
+            document.getElementById("vozes").value;
+
+        const voz =
+            listaVozes[indice];
+
+        const texto =
+            document.getElementById("texto").value;
+
+        speechSynthesis.cancel();
+
+        const fala =
+            new SpeechSynthesisUtterance(texto);
+
+        fala.voice = voz;
+        fala.lang = voz.lang;
+
+        speechSynthesis.speak(fala);
+
+        console.log(
+            "Usando voz:",
+            voz.name
+        );
+
+    });
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,3 @@
+cd "C:\Users\marcio\Documents\GitHub\projeto quiz web\copilot\quiz v2"
+python -m http.server 8000
+http://localhost:8000

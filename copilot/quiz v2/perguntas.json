@@ -1,0 +1,32 @@
+[
+  {
+    "pergunta": "Qual é a capital do Brasil?",
+    "opcoes": [
+      "São Paulo",
+      "Brasília",
+      "Rio de Janeiro",
+      "Salvador"
+    ],
+    "resposta": "Brasília"
+  },
+  {
+    "pergunta": "Quanto é cinco mais sete?",
+    "opcoes": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "resposta": "12"
+  },
+{
+  "pergunta": "Qual dos seguintes animais pertence à ordem dos primatas?",
+  "opcoes": [
+    "Chimpanzé",
+    "Leão",
+    "Elefante",
+    "Golfinho"
+  ],
+  "resposta": "Chimpanzé"
+}
+]

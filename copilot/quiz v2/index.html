@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Quiz Mobile</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+</head>
+<body>
+
+    <!-- TELA INICIAL -->
+
+    <div id="startScreen" class="start-screen">
+
+        <div class="start-card">
+
+            <h1>🎯 Quiz</h1>
+
+            <p>
+                Teste seus conhecimentos.
+            </p>
+
+            <label
+                for="voiceSelect"
+                style="
+                    display:block;
+                    margin-bottom:10px;
+                    font-weight:bold;
+                "
+            >
+                Escolha a voz da narração
+            </label>
+
+            <select
+                id="voiceSelect"
+                class="voice-select"
+            >
+                <option>
+                    Carregando vozes PT-BR...
+                </option>
+            </select>
+
+            <br><br>
+
+            <button
+                id="testVoiceBtn"
+                class="start-btn"
+                style="
+                    background:#10b981;
+                    margin-bottom:10px;
+                "
+            >
+                🎙️ Testar Voz
+            </button>
+
+            <button
+                id="startBtn"
+                class="start-btn"
+            >
+                ▶️ Iniciar Quiz
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- QUIZ -->
+
+    <div
+        id="quizArea"
+        class="quiz-container"
+        style="display:none;"
+    >
+
+        <h1>🎯 Quiz</h1>
+
+        <div class="timer-area">
+
+            <div class="timer-text">
+                Tempo:
+                <span id="timer">20</span>s
+            </div>
+
+            <div class="progress">
+
+                <div id="progressBar"></div>
+
+            </div>
+
+        </div>
+
+        <div
+            id="question"
+            class="question"
+        ></div>
+
+        <div
+            id="options"
+            class="options"
+        ></div>
+
+        <div
+            id="info"
+            class="info"
+        ></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
