@@ -1,0 +1,8 @@
+Coloque aqui as imagens de fundo do quiz (.jpg, .jpeg, .png, .webp ou .gif).
+
+A cada quiz gravado, o script escolhe aleatoriamente uma imagem desta pasta
+(evitando repetir a mesma imagem usada no vídeo imediatamente anterior quando
+houver 2 ou mais imagens).
+
+Recomendação de formato: imagem vertical 9:16 (ex.: 1080x1920) para melhor
+enquadramento nos vídeos.

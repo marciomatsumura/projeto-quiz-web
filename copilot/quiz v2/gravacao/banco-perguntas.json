@@ -1,0 +1,3549 @@
+{
+  "Astronomia": [
+    {
+      "pergunta": "Qual é o maior planeta do Sistema Solar?",
+      "opcoes": [
+        "Terra",
+        "Saturno",
+        "Júpiter",
+        "Netuno"
+      ],
+      "resposta": "Júpiter",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual planeta é conhecido como Planeta Vermelho?",
+      "opcoes": [
+        "Marte",
+        "Vênus",
+        "Mercúrio",
+        "Urano"
+      ],
+      "resposta": "Marte",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos planetas existem no Sistema Solar?",
+      "opcoes": [
+        "Sete",
+        "Oito",
+        "Nove",
+        "Dez"
+      ],
+      "resposta": "Oito",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o planeta mais próximo do Sol?",
+      "opcoes": [
+        "Vênus",
+        "Mercúrio",
+        "Marte",
+        "Terra"
+      ],
+      "resposta": "Mercúrio",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual planeta é famoso pelos seus anéis brilhantes?",
+      "opcoes": [
+        "Júpiter",
+        "Urano",
+        "Saturno",
+        "Netuno"
+      ],
+      "resposta": "Saturno",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome da nossa galáxia?",
+      "opcoes": [
+        "Andrômeda",
+        "Via Láctea",
+        "Sombrero",
+        "Centauro"
+      ],
+      "resposta": "Via Láctea",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a estrela mais próxima da Terra?",
+      "opcoes": [
+        "Sírius",
+        "Sol",
+        "Alpha Centauri",
+        "Polaris"
+      ],
+      "resposta": "Sol",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual planeta é o mais quente do Sistema Solar?",
+      "opcoes": [
+        "Mercúrio",
+        "Vênus",
+        "Marte",
+        "Júpiter"
+      ],
+      "resposta": "Vênus",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o satélite natural da Terra?",
+      "opcoes": [
+        "Fobos",
+        "Titã",
+        "Lua",
+        "Europa"
+      ],
+      "resposta": "Lua",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano o ser humano pisou na Lua pela primeira vez?",
+      "opcoes": [
+        "1965",
+        "1969",
+        "1972",
+        "1975"
+      ],
+      "resposta": "1969",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o planeta mais distante do Sol no Sistema Solar?",
+      "opcoes": [
+        "Netuno",
+        "Urano",
+        "Saturno",
+        "Plutão"
+      ],
+      "resposta": "Netuno",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome da estrela que brilha mais forte no céu noturno?",
+      "opcoes": [
+        "Sírius",
+        "Polaris",
+        "Betelgeuse",
+        "Vega"
+      ],
+      "resposta": "Sírius",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o maior satélite natural de Júpiter?",
+      "opcoes": [
+        "Europa",
+        "Ganimedes",
+        "Io",
+        "Calisto"
+      ],
+      "resposta": "Ganimedes",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "O que é um ano-luz?",
+      "opcoes": [
+        "Uma unidade de tempo",
+        "Uma unidade de distância",
+        "Uma unidade de massa",
+        "Uma unidade de brilho"
+      ],
+      "resposta": "Uma unidade de distância",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual planeta gira deitado de lado ao redor do Sol?",
+      "opcoes": [
+        "Urano",
+        "Netuno",
+        "Marte",
+        "Mercúrio"
+      ],
+      "resposta": "Urano",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome do telescópio espacial lançado pela NASA em 1990?",
+      "opcoes": [
+        "James Webb",
+        "Hubble",
+        "Kepler",
+        "Chandra"
+      ],
+      "resposta": "Hubble",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o maior planeta rochoso do Sistema Solar?",
+      "opcoes": [
+        "Marte",
+        "Vênus",
+        "Terra",
+        "Mercúrio"
+      ],
+      "resposta": "Terra",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em qual planeta do Sistema Solar poderiam existir condições para vida?",
+      "opcoes": [
+        "Terra",
+        "Vênus",
+        "Mercúrio",
+        "Netuno"
+      ],
+      "resposta": "Terra",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a causa das fases da Lua?",
+      "opcoes": [
+        "A sombra da Terra sobre a Lua",
+        "A posição relativa da Lua, da Terra e do Sol",
+        "As nuvens na atmosfera lunar",
+        "A rotação da Lua sobre o próprio eixo em 24 horas"
+      ],
+      "resposta": "A posição relativa da Lua, da Terra e do Sol",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "O que é um eclipse solar?",
+      "opcoes": [
+        "A Lua escurece ao entrar na sombra da Terra",
+        "A Lua passa entre o Sol e a Terra",
+        "O Sol entra em erupção",
+        "A Terra passa entre o Sol e a Lua"
+      ],
+      "resposta": "A Lua passa entre o Sol e a Terra",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome da explosão que marca o fim da vida de uma estrela muito massiva?",
+      "opcoes": [
+        "Supernova",
+        "Nebulosa planetária",
+        "Anã branca",
+        "Cometa"
+      ],
+      "resposta": "Supernova",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a estrela que fica no centro do Sistema Solar?",
+      "opcoes": [
+        "Sol",
+        "Polaris",
+        "Sírius",
+        "Alpha Centauri"
+      ],
+      "resposta": "Sol",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o planeta conhecido como 'gigante gasoso' mais próximo do Sol?",
+      "opcoes": [
+        "Júpiter",
+        "Saturno",
+        "Urano",
+        "Netuno"
+      ],
+      "resposta": "Júpiter",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome da primeira mulher a ir ao espaço?",
+      "opcoes": [
+        "Valentina Tereshkova",
+        "Sally Ride",
+        "Mae Jemison",
+        "Svetlana Savitskaya"
+      ],
+      "resposta": "Valentina Tereshkova",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome do primeiro satélite artificial lançado ao espaço?",
+      "opcoes": [
+        "Sputnik 1",
+        "Explorer 1",
+        "Apollo 11",
+        "Vostok 1"
+      ],
+      "resposta": "Sputnik 1",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quem foi o primeiro ser humano a viajar para o espaço?",
+      "opcoes": [
+        "Yuri Gagarin",
+        "Alan Shepard",
+        "Neil Armstrong",
+        "John Glenn"
+      ],
+      "resposta": "Yuri Gagarin",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano o Sputnik 1 foi lançado?",
+      "opcoes": [
+        "1957",
+        "1961",
+        "1969",
+        "1972"
+      ],
+      "resposta": "1957",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome do rover da NASA que pousou em Marte em 2021?",
+      "opcoes": [
+        "Perseverance",
+        "Curiosity",
+        "Spirit",
+        "Opportunity"
+      ],
+      "resposta": "Perseverance",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome da empresa espacial fundada por Elon Musk?",
+      "opcoes": [
+        "Blue Origin",
+        "SpaceX",
+        "Virgin Galactic",
+        "Boeing Space"
+      ],
+      "resposta": "SpaceX",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "O que são meteoros?",
+      "opcoes": [
+        "Fenômenos luminosos ao atravessar a atmosfera",
+        "Estrelas que mudam de lugar",
+        "Pedras no Sol",
+        "Luas de outros planetas"
+      ],
+      "resposta": "Fenômenos luminosos ao atravessar a atmosfera",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome da região do Sistema Solar onde ficam muitos asteroides?",
+      "opcoes": [
+        "Cinturão de Kuiper",
+        "Cinturão de Asteroides",
+        "Nuvem de Oort",
+        "Disco de Acréscimo"
+      ],
+      "resposta": "Cinturão de Asteroides",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o planeta mais frio do Sistema Solar?",
+      "opcoes": [
+        "Netuno",
+        "Urano",
+        "Saturno",
+        "Marte"
+      ],
+      "resposta": "Urano",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome da nossa galáxia vizinha mais próxima?",
+      "opcoes": [
+        "Andrômeda",
+        "Sombrero",
+        "Centaurus A",
+        "Via Láctea"
+      ],
+      "resposta": "Andrômeda",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a principal característica de um buraco negro?",
+      "opcoes": [
+        "Gravidade extremamente forte",
+        "Luz própria intensa",
+        "Temperatura baixíssima",
+        "Atmosfera gasosa"
+      ],
+      "resposta": "Gravidade extremamente forte",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome do fenômeno em que a luz é desviada por corpos muito massivos?",
+      "opcoes": [
+        "Lente gravitacional",
+        "Efeito estufa",
+        "Radiação Hawking",
+        "Massa crítica"
+      ],
+      "resposta": "Lente gravitacional",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a idade aproximada do universo?",
+      "opcoes": [
+        "Cerca de 13,8 bilhões de anos",
+        "Cerca de 1,4 bilhão de anos",
+        "Cerca de 100 milhões de anos",
+        "Cerca de 500 bilhões de anos"
+      ],
+      "resposta": "Cerca de 13,8 bilhões de anos",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome da teoria que descreve a origem do universo?",
+      "opcoes": [
+        "Big Bang",
+        "Big Crunch",
+        "Relatividade",
+        "Evolução"
+      ],
+      "resposta": "Big Bang",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos satélites naturais Marte possui?",
+      "opcoes": [
+        "Dois",
+        "Um",
+        "Três",
+        "Quatro"
+      ],
+      "resposta": "Dois",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome do maior vulcão conhecido do Sistema Solar, localizado em Marte?",
+      "opcoes": [
+        "Olympus Mons",
+        "Monte Everests",
+        "Mauna Kea",
+        "Vesúvio"
+      ],
+      "resposta": "Olympus Mons",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a camada do Sol que vemos com nossos olhos?",
+      "opcoes": [
+        "Fotosfera",
+        "Coroa",
+        "Núcleo",
+        "Cromosfera"
+      ],
+      "resposta": "Fotosfera",
+      "gerado": "N"
+    }
+  ],
+  "Conhecimentos Gerais": [
+    {
+      "pergunta": "Qual é o maior oceano da Terra?",
+      "opcoes": [
+        "Atlântico",
+        "Índico",
+        "Pacífico",
+        "Ártico"
+      ],
+      "resposta": "Pacífico",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos dias tem um ano bissexto?",
+      "opcoes": [
+        "364",
+        "365",
+        "366",
+        "367"
+      ],
+      "resposta": "366",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o metal líquido à temperatura ambiente?",
+      "opcoes": [
+        "Ferro",
+        "Alumínio",
+        "Mercúrio",
+        "Cobre"
+      ],
+      "resposta": "Mercúrio",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o idioma mais falado no Brasil?",
+      "opcoes": [
+        "Espanhol",
+        "Português",
+        "Inglês",
+        "Italiano"
+      ],
+      "resposta": "Português",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos lados tem um hexágono?",
+      "opcoes": [
+        "Cinco",
+        "Seis",
+        "Sete",
+        "Oito"
+      ],
+      "resposta": "Seis",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a moeda oficial do Japão?",
+      "opcoes": [
+        "Won",
+        "Yuan",
+        "Iene",
+        "Dólar"
+      ],
+      "resposta": "Iene",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual pintor criou a obra Mona Lisa?",
+      "opcoes": [
+        "Van Gogh",
+        "Picasso",
+        "Leonardo da Vinci",
+        "Michelangelo"
+      ],
+      "resposta": "Leonardo da Vinci",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o maior continente em extensão territorial?",
+      "opcoes": [
+        "África",
+        "América",
+        "Ásia",
+        "Europa"
+      ],
+      "resposta": "Ásia",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual elemento químico tem o símbolo O?",
+      "opcoes": [
+        "Ouro",
+        "Oxigênio",
+        "Ósmio",
+        "Prata"
+      ],
+      "resposta": "Oxigênio",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos minutos tem uma hora e meia?",
+      "opcoes": [
+        "80",
+        "90",
+        "100",
+        "120"
+      ],
+      "resposta": "90",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital da França?",
+      "opcoes": [
+        "Lyon",
+        "Paris",
+        "Marselha",
+        "Nice"
+      ],
+      "resposta": "Paris",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital da Argentina?",
+      "opcoes": [
+        "Rosário",
+        "Buenos Aires",
+        "Córdoba",
+        "La Plata"
+      ],
+      "resposta": "Buenos Aires",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital da Itália?",
+      "opcoes": [
+        "Milão",
+        "Roma",
+        "Veneza",
+        "Florença"
+      ],
+      "resposta": "Roma",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital da Espanha?",
+      "opcoes": [
+        "Barcelona",
+        "Madri",
+        "Sevilha",
+        "Valência"
+      ],
+      "resposta": "Madri",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital da Alemanha?",
+      "opcoes": [
+        "Munique",
+        "Berlim",
+        "Hamburgo",
+        "Colônia"
+      ],
+      "resposta": "Berlim",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital dos Estados Unidos?",
+      "opcoes": [
+        "Nova York",
+        "Washington, D.C.",
+        "Los Angeles",
+        "Chicago"
+      ],
+      "resposta": "Washington, D.C.",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos dias tem uma semana?",
+      "opcoes": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "resposta": "7",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos meses têm 30 dias?",
+      "opcoes": [
+        "Quatro",
+        "Cinco",
+        "Seis",
+        "Sete"
+      ],
+      "resposta": "Quatro",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o maior país da América do Sul?",
+      "opcoes": [
+        "Argentina",
+        "Brasil",
+        "Peru",
+        "Colômbia"
+      ],
+      "resposta": "Brasil",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a moeda oficial dos Estados Unidos?",
+      "opcoes": [
+        "Euro",
+        "Dólar",
+        "Libra",
+        "Peso"
+      ],
+      "resposta": "Dólar",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a moeda oficial do Reino Unido?",
+      "opcoes": [
+        "Euro",
+        "Libra esterlina",
+        "Dólar",
+        "Franco"
+      ],
+      "resposta": "Libra esterlina",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a moeda oficial do Brasil?",
+      "opcoes": [
+        "Real",
+        "Peso",
+        "Dólar",
+        "Coroa"
+      ],
+      "resposta": "Real",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome do maior deserto quente do mundo?",
+      "opcoes": [
+        "Saara",
+        "Gobi",
+        "Atacama",
+        "Kalahari"
+      ],
+      "resposta": "Saara",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o país mais populoso do mundo atualmente?",
+      "opcoes": [
+        "China",
+        "Índia",
+        "Estados Unidos",
+        "Indonésia"
+      ],
+      "resposta": "Índia",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o único país que tem um único fuso horário?",
+      "opcoes": [
+        "China",
+        "Brasil",
+        "Rússia",
+        "Canadá"
+      ],
+      "resposta": "China",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o elemento químico representado pelo símbolo Na?",
+      "opcoes": [
+        "Sódio",
+        "Nitrogênio",
+        "Níquel",
+        "Neônio"
+      ],
+      "resposta": "Sódio",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o elemento químico representado pelo símbolo K?",
+      "opcoes": [
+        "Potássio",
+        "Cálcio",
+        "Cobre",
+        "Criptônio"
+      ],
+      "resposta": "Potássio",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o elemento químico representado pelo símbolo Fe?",
+      "opcoes": [
+        "Ferro",
+        "Flúor",
+        "Fósforo",
+        "Franco"
+      ],
+      "resposta": "Ferro",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o planeta mais próximo da Terra?",
+      "opcoes": [
+        "Vênus",
+        "Marte",
+        "Mercúrio",
+        "Júpiter"
+      ],
+      "resposta": "Vênus",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome da obra de Leonardo da Vinci que representa a última ceia de Jesus?",
+      "opcoes": [
+        "A Última Ceia",
+        "A Criação de Adão",
+        "Guernica",
+        "O Nascimento de Vênus"
+      ],
+      "resposta": "A Última Ceia",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quem pintou 'A Noite Estrelada'?",
+      "opcoes": [
+        "Vincent van Gogh",
+        "Pablo Picasso",
+        "Claude Monet",
+        "Salvador Dalí"
+      ],
+      "resposta": "Vincent van Gogh",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantas cordas tem um violão comum?",
+      "opcoes": [
+        "Quatro",
+        "Cinco",
+        "Seis",
+        "Sete"
+      ],
+      "resposta": "Seis",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o instrumento de cordas mais comum em uma orquestra sinfônica?",
+      "opcoes": [
+        "Violino",
+        "Piano",
+        "Flauta",
+        "Trompete"
+      ],
+      "resposta": "Violino",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o idioma oficial da Austrália?",
+      "opcoes": [
+        "Inglês",
+        "Francês",
+        "Espanhol",
+        "Alemão"
+      ],
+      "resposta": "Inglês",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o idioma oficial do Brasil?",
+      "opcoes": [
+        "Espanhol",
+        "Português",
+        "Inglês",
+        "Italiano"
+      ],
+      "resposta": "Português",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos segundos tem um minuto?",
+      "opcoes": [
+        "30",
+        "45",
+        "60",
+        "90"
+      ],
+      "resposta": "60",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o maior animal terrestre do mundo?",
+      "opcoes": [
+        "Elefante-africano",
+        "Girafa",
+        "Rinoceronte",
+        "Hipopótamo"
+      ],
+      "resposta": "Elefante-africano",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome do processo pelo qual a água líquida se transforma em vapor?",
+      "opcoes": [
+        "Evaporação",
+        "Condensação",
+        "Solidificação",
+        "Sublimação"
+      ],
+      "resposta": "Evaporação",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a cor resultante da mistura de azul e amarelo?",
+      "opcoes": [
+        "Verde",
+        "Laranja",
+        "Roxo",
+        "Marrom"
+      ],
+      "resposta": "Verde",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o maior órgão interno do corpo humano?",
+      "opcoes": [
+        "Fígado",
+        "Coração",
+        "Pulmão",
+        "Estômago"
+      ],
+      "resposta": "Fígado",
+      "gerado": "N"
+    }
+  ],
+  "Geografia": [
+    {
+      "pergunta": "Qual é a capital da Austrália?",
+      "opcoes": [
+        "Sydney",
+        "Melbourne",
+        "Camberra",
+        "Perth"
+      ],
+      "resposta": "Camberra",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o país mais extenso do mundo em área?",
+      "opcoes": [
+        "Canadá",
+        "China",
+        "Estados Unidos",
+        "Rússia"
+      ],
+      "resposta": "Rússia",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em qual continente fica o Deserto do Saara?",
+      "opcoes": [
+        "Ásia",
+        "África",
+        "América do Sul",
+        "Oceania"
+      ],
+      "resposta": "África",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital do Canadá?",
+      "opcoes": [
+        "Toronto",
+        "Vancouver",
+        "Ottawa",
+        "Montreal"
+      ],
+      "resposta": "Ottawa",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual rio corta a cidade de Londres?",
+      "opcoes": [
+        "Sena",
+        "Tâmisa",
+        "Danúbio",
+        "Reno"
+      ],
+      "resposta": "Tâmisa",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital de Portugal?",
+      "opcoes": [
+        "Porto",
+        "Lisboa",
+        "Coimbra",
+        "Braga"
+      ],
+      "resposta": "Lisboa",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a montanha mais alta do mundo?",
+      "opcoes": [
+        "K2",
+        "Aconcágua",
+        "Monte Everest",
+        "Mont Blanc"
+      ],
+      "resposta": "Monte Everest",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual estado brasileiro tem como capital Salvador?",
+      "opcoes": [
+        "Pernambuco",
+        "Ceará",
+        "Bahia",
+        "Sergipe"
+      ],
+      "resposta": "Bahia",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o menor país do mundo?",
+      "opcoes": [
+        "Mônaco",
+        "Vaticano",
+        "San Marino",
+        "Malta"
+      ],
+      "resposta": "Vaticano",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos estados possui o Brasil, além do Distrito Federal?",
+      "opcoes": [
+        "25",
+        "26",
+        "27",
+        "28"
+      ],
+      "resposta": "26",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital da Itália?",
+      "opcoes": [
+        "Milão",
+        "Roma",
+        "Nápoles",
+        "Turim"
+      ],
+      "resposta": "Roma",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital da Alemanha?",
+      "opcoes": [
+        "Munique",
+        "Berlim",
+        "Frankfurt",
+        "Hamburgo"
+      ],
+      "resposta": "Berlim",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital dos Estados Unidos?",
+      "opcoes": [
+        "Nova York",
+        "Washington, D.C.",
+        "Los Angeles",
+        "Miami"
+      ],
+      "resposta": "Washington, D.C.",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital da Argentina?",
+      "opcoes": [
+        "Córdoba",
+        "Buenos Aires",
+        "Rosário",
+        "Mendoza"
+      ],
+      "resposta": "Buenos Aires",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital do Chile?",
+      "opcoes": [
+        "Valparaíso",
+        "Santiago",
+        "Concepción",
+        "Viña del Mar"
+      ],
+      "resposta": "Santiago",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital do México?",
+      "opcoes": [
+        "Guadalajara",
+        "Cidade do México",
+        "Monterrey",
+        "Cancún"
+      ],
+      "resposta": "Cidade do México",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual rio passa pela cidade de Roma?",
+      "opcoes": [
+        "Tâmisa",
+        "Tibre",
+        "Sena",
+        "Danúbio"
+      ],
+      "resposta": "Tibre",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual rio passa pela cidade de Paris?",
+      "opcoes": [
+        "Sena",
+        "Tâmisa",
+        "Reno",
+        "Pó"
+      ],
+      "resposta": "Sena",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual rio passa pela cidade do Cairo?",
+      "opcoes": [
+        "Nilo",
+        "Eufrates",
+        "Tigre",
+        "Amazonas"
+      ],
+      "resposta": "Nilo",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual rio é o mais extenso do mundo?",
+      "opcoes": [
+        "Amazonas",
+        "Nilo",
+        "Mississippi",
+        "Yangtzé"
+      ],
+      "resposta": "Amazonas",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a maior floresta tropical do mundo?",
+      "opcoes": [
+        "Floresta Amazônica",
+        "Floresta do Congo",
+        "Taiga",
+        "Mata Atlântica"
+      ],
+      "resposta": "Floresta Amazônica",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o maior estado brasileiro em extensão territorial?",
+      "opcoes": [
+        "Amazonas",
+        "Pará",
+        "Mato Grosso",
+        "Bahia"
+      ],
+      "resposta": "Amazonas",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o menor estado brasileiro em extensão territorial?",
+      "opcoes": [
+        "Sergipe",
+        "Alagoas",
+        "Rio de Janeiro",
+        "Espírito Santo"
+      ],
+      "resposta": "Sergipe",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual estado brasileiro tem como capital Curitiba?",
+      "opcoes": [
+        "Paraná",
+        "Santa Catarina",
+        "Rio Grande do Sul",
+        "São Paulo"
+      ],
+      "resposta": "Paraná",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual estado brasileiro tem como capital Fortaleza?",
+      "opcoes": [
+        "Ceará",
+        "Rio Grande do Norte",
+        "Piauí",
+        "Maranhão"
+      ],
+      "resposta": "Ceará",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual estado brasileiro tem como capital Recife?",
+      "opcoes": [
+        "Pernambuco",
+        "Paraíba",
+        "Alagoas",
+        "Bahia"
+      ],
+      "resposta": "Pernambuco",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual estado brasileiro tem como capital Belo Horizonte?",
+      "opcoes": [
+        "Minas Gerais",
+        "Goiás",
+        "Espírito Santo",
+        "Rio de Janeiro"
+      ],
+      "resposta": "Minas Gerais",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual estado brasileiro tem como capital Manaus?",
+      "opcoes": [
+        "Amazonas",
+        "Rondônia",
+        "Pará",
+        "Acre"
+      ],
+      "resposta": "Amazonas",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual cidade é a capital do Brasil?",
+      "opcoes": [
+        "Rio de Janeiro",
+        "Brasília",
+        "São Paulo",
+        "Salvador"
+      ],
+      "resposta": "Brasília",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital do Peru?",
+      "opcoes": [
+        "Lima",
+        "Quito",
+        "Bogotá",
+        "La Paz"
+      ],
+      "resposta": "Lima",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital da Colômbia?",
+      "opcoes": [
+        "Bogotá",
+        "Medellín",
+        "Cali",
+        "Quito"
+      ],
+      "resposta": "Bogotá",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital do Japão?",
+      "opcoes": [
+        "Osaka",
+        "Tóquio",
+        "Quioto",
+        "Nagoya"
+      ],
+      "resposta": "Tóquio",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital da China?",
+      "opcoes": [
+        "Xangai",
+        "Pequim",
+        "Hong Kong",
+        "Cantão"
+      ],
+      "resposta": "Pequim",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a capital da África do Sul (sede do governo)?",
+      "opcoes": [
+        "Cidade do Cabo",
+        "Pretória",
+        "Joanesburgo",
+        "Durban"
+      ],
+      "resposta": "Pretória",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o continente com mais países?",
+      "opcoes": [
+        "África",
+        "Ásia",
+        "Europa",
+        "América"
+      ],
+      "resposta": "África",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o maior deserto do mundo em área?",
+      "opcoes": [
+        "Deserto da Antártica",
+        "Saara",
+        "Gobi",
+        "Kalahari"
+      ],
+      "resposta": "Deserto da Antártica",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o ponto mais profundo dos oceanos?",
+      "opcoes": [
+        "Fossa das Marianas",
+        "Fossa de Porto Rico",
+        "Fossa de Java",
+        "Fossa das Aleutas"
+      ],
+      "resposta": "Fossa das Marianas",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome da maior ilha do mundo?",
+      "opcoes": [
+        "Groenlândia",
+        "Nova Guiné",
+        "Bornéu",
+        "Madagascar"
+      ],
+      "resposta": "Groenlândia",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a cordilheira mais longa do mundo?",
+      "opcoes": [
+        "Cordilheira dos Andes",
+        "Montanhas Rochosas",
+        "Himalaia",
+        "Alpes"
+      ],
+      "resposta": "Cordilheira dos Andes",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual país faz fronteira com o Brasil ao sul?",
+      "opcoes": [
+        "Uruguai",
+        "Venezuela",
+        "Colômbia",
+        "Peru"
+      ],
+      "resposta": "Uruguai",
+      "gerado": "N"
+    }
+  ],
+  "História": [
+    {
+      "pergunta": "Em que ano ocorreu a Proclamação da República no Brasil?",
+      "opcoes": [
+        "1822",
+        "1888",
+        "1889",
+        "1891"
+      ],
+      "resposta": "1889",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual civilização construiu as pirâmides de Gizé?",
+      "opcoes": [
+        "Romana",
+        "Grega",
+        "Egípcia",
+        "Maias"
+      ],
+      "resposta": "Egípcia",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quem foi o primeiro presidente do Brasil?",
+      "opcoes": [
+        "Getúlio Vargas",
+        "Deodoro da Fonseca",
+        "Dom Pedro II",
+        "Floriano Peixoto"
+      ],
+      "resposta": "Deodoro da Fonseca",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano começou a Segunda Guerra Mundial?",
+      "opcoes": [
+        "1935",
+        "1939",
+        "1941",
+        "1945"
+      ],
+      "resposta": "1939",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual navegador chegou ao Brasil em 1500?",
+      "opcoes": [
+        "Cristóvão Colombo",
+        "Vasco da Gama",
+        "Pedro Álvares Cabral",
+        "Fernão de Magalhães"
+      ],
+      "resposta": "Pedro Álvares Cabral",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano caiu o Muro de Berlim?",
+      "opcoes": [
+        "1985",
+        "1989",
+        "1991",
+        "1994"
+      ],
+      "resposta": "1989",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual país foi berço dos Jogos Olímpicos antigos?",
+      "opcoes": [
+        "Itália",
+        "Egito",
+        "Grécia",
+        "Turquia"
+      ],
+      "resposta": "Grécia",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que cidade nasceu o Império Romano?",
+      "opcoes": [
+        "Atenas",
+        "Roma",
+        "Veneza",
+        "Nápoles"
+      ],
+      "resposta": "Roma",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quem inventou a imprensa com tipos móveis na Europa?",
+      "opcoes": [
+        "Galileu Galilei",
+        "Johannes Gutenberg",
+        "Isaac Newton",
+        "Nikola Tesla"
+      ],
+      "resposta": "Johannes Gutenberg",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano o Brasil declarou independência de Portugal?",
+      "opcoes": [
+        "1808",
+        "1822",
+        "1831",
+        "1889"
+      ],
+      "resposta": "1822",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano o Brasil foi descoberto pelos portugueses?",
+      "opcoes": [
+        "1500",
+        "1492",
+        "1498",
+        "1502"
+      ],
+      "resposta": "1500",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual foi a primeira capital do Brasil?",
+      "opcoes": [
+        "Rio de Janeiro",
+        "Salvador",
+        "Brasília",
+        "São Vicente"
+      ],
+      "resposta": "Salvador",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano a escravidão foi abolida no Brasil?",
+      "opcoes": [
+        "1888",
+        "1889",
+        "1870",
+        "1891"
+      ],
+      "resposta": "1888",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quem assinou a Lei Áurea?",
+      "opcoes": [
+        "Dom Pedro II",
+        "Princesa Isabel",
+        "Deodoro da Fonseca",
+        "Getúlio Vargas"
+      ],
+      "resposta": "Princesa Isabel",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano proclamou-se a República no Brasil?",
+      "opcoes": [
+        "1889",
+        "1822",
+        "1888",
+        "1930"
+      ],
+      "resposta": "1889",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual foi o primeiro presidente do Brasil?",
+      "opcoes": [
+        "Deodoro da Fonseca",
+        "Floriano Peixoto",
+        "Getúlio Vargas",
+        "Prudente de Morais"
+      ],
+      "resposta": "Deodoro da Fonseca",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano o Brasil declarou sua independência de Portugal?",
+      "opcoes": [
+        "1822",
+        "1808",
+        "1831",
+        "1889"
+      ],
+      "resposta": "1822",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quem proclamou a independência do Brasil?",
+      "opcoes": [
+        "Dom Pedro I",
+        "Dom Pedro II",
+        "Dom João VI",
+        "Tiradentes"
+      ],
+      "resposta": "Dom Pedro I",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual foi o movimento que lutou pela independência do Brasil?",
+      "opcoes": [
+        "Inconfidência Mineira",
+        "Revolta dos Alfaiates",
+        "Revolução Farroupilha",
+        "Revolta da Vacina"
+      ],
+      "resposta": "Inconfidência Mineira",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano ocorreu a Revolução Farroupilha no Rio Grande do Sul?",
+      "opcoes": [
+        "1835",
+        "1822",
+        "1889",
+        "1930"
+      ],
+      "resposta": "1835",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual foi o primeiro nome dado ao Brasil pelos portugueses?",
+      "opcoes": [
+        "Terra de Santa Cruz",
+        "Nova Lusitânia",
+        "Brazilwood",
+        "Colônia Nova"
+      ],
+      "resposta": "Terra de Santa Cruz",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano chegou ao Brasil a família real portuguesa?",
+      "opcoes": [
+        "1808",
+        "1822",
+        "1789",
+        "1889"
+      ],
+      "resposta": "1808",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quem foi o líder da Revolução Pernambucana de 1817?",
+      "opcoes": [
+        "Domingos José Martins",
+        "Tiradentes",
+        "Frei Caneca",
+        "D. Pedro I"
+      ],
+      "resposta": "Domingos José Martins",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano aconteceu a Revolução de 1930 no Brasil?",
+      "opcoes": [
+        "1930",
+        "1922",
+        "1945",
+        "1964"
+      ],
+      "resposta": "1930",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quem liderou o Governo Provisório após a Revolução de 1930?",
+      "opcoes": [
+        "Getúlio Vargas",
+        "Juscelino Kubitschek",
+        "Jânio Quadros",
+        "Jango"
+      ],
+      "resposta": "Getúlio Vargas",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano o Brasil entrou na Segunda Guerra Mundial?",
+      "opcoes": [
+        "1942",
+        "1939",
+        "1945",
+        "1941"
+      ],
+      "resposta": "1942",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual foi o período conhecido como Estado Novo no Brasil?",
+      "opcoes": [
+        "1937-1945",
+        "1930-1937",
+        "1945-1964",
+        "1964-1985"
+      ],
+      "resposta": "1937-1945",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano aconteceu o Golpe Militar no Brasil?",
+      "opcoes": [
+        "1964",
+        "1930",
+        "1945",
+        "1985"
+      ],
+      "resposta": "1964",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano ocorreu a redemocratização com a eleição de Tancredo Neves?",
+      "opcoes": [
+        "1985",
+        "1964",
+        "1992",
+        "2002"
+      ],
+      "resposta": "1985",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual documento foi promulgado em 1988 no Brasil?",
+      "opcoes": [
+        "Constituição Cidadã",
+        "Lei Áurea",
+        "Estatuto do Idoso",
+        "Código Civil"
+      ],
+      "resposta": "Constituição Cidadã",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano o ser humano pisou na Lua pela primeira vez?",
+      "opcoes": [
+        "1969",
+        "1961",
+        "1965",
+        "1972"
+      ],
+      "resposta": "1969",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano a União Soviética foi dissolvida?",
+      "opcoes": [
+        "1991",
+        "1989",
+        "1985",
+        "1993"
+      ],
+      "resposta": "1991",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano terminou a Segunda Guerra Mundial?",
+      "opcoes": [
+        "1945",
+        "1939",
+        "1944",
+        "1946"
+      ],
+      "resposta": "1945",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quem foi o líder da Alemanha nazista?",
+      "opcoes": [
+        "Adolf Hitler",
+        "Benito Mussolini",
+        "Josef Stalin",
+        "Francisco Franco"
+      ],
+      "resposta": "Adolf Hitler",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quem foi o líder da Revolução Russa de 1917?",
+      "opcoes": [
+        "Vladimir Lênin",
+        "Josef Stalin",
+        "Leon Trotsky",
+        "Mikhail Gorbachev"
+      ],
+      "resposta": "Vladimir Lênin",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual foi a civilização que construiu Machu Picchu?",
+      "opcoes": [
+        "Inca",
+        "Maia",
+        "Asteca",
+        "Tolteca"
+      ],
+      "resposta": "Inca",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual foi a civilização que construiu as pirâmides de Gizé?",
+      "opcoes": [
+        "Egípcia",
+        "Romana",
+        "Grega",
+        "Persa"
+      ],
+      "resposta": "Egípcia",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quem foi o primeiro imperador romano?",
+      "opcoes": [
+        "Augusto",
+        "Júlio César",
+        "Nero",
+        "Trajano"
+      ],
+      "resposta": "Augusto",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quem foi o primeiro presidente dos Estados Unidos?",
+      "opcoes": [
+        "George Washington",
+        "Abraham Lincoln",
+        "Thomas Jefferson",
+        "John Adams"
+      ],
+      "resposta": "George Washington",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual foi o nome do período de governo de Getúlio Vargas entre 1937 e 1945?",
+      "opcoes": [
+        "Estado Novo",
+        "Era Vargas",
+        "República Velha",
+        "Ditadura Militar"
+      ],
+      "resposta": "Estado Novo",
+      "gerado": "N"
+    }
+  ],
+  "Ciências e Corpo Humano": [
+    {
+      "pergunta": "Qual é o maior órgão do corpo humano?",
+      "opcoes": [
+        "Coração",
+        "Fígado",
+        "Pele",
+        "Pulmão"
+      ],
+      "resposta": "Pele",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos ossos tem o corpo humano adulto aproximadamente?",
+      "opcoes": [
+        "156",
+        "186",
+        "206",
+        "256"
+      ],
+      "resposta": "206",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual gás as plantas absorvem na fotossíntese?",
+      "opcoes": [
+        "Oxigênio",
+        "Nitrogênio",
+        "Gás carbônico",
+        "Hélio"
+      ],
+      "resposta": "Gás carbônico",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o símbolo químico do ouro?",
+      "opcoes": [
+        "Ag",
+        "Au",
+        "Fe",
+        "Gd"
+      ],
+      "resposta": "Au",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual órgão é responsável por bombear o sangue?",
+      "opcoes": [
+        "Cérebro",
+        "Pulmão",
+        "Coração",
+        "Rim"
+      ],
+      "resposta": "Coração",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a fórmula química da água?",
+      "opcoes": [
+        "CO2",
+        "H2O",
+        "O2",
+        "NaCl"
+      ],
+      "resposta": "H2O",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos dentes permanentes um adulto geralmente possui?",
+      "opcoes": [
+        "28",
+        "30",
+        "32",
+        "36"
+      ],
+      "resposta": "32",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual vitamina é produzida pela pele com exposição ao sol?",
+      "opcoes": [
+        "Vitamina A",
+        "Vitamina B12",
+        "Vitamina C",
+        "Vitamina D"
+      ],
+      "resposta": "Vitamina D",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o estado físico da água a 120 °C ao nível do mar?",
+      "opcoes": [
+        "Sólido",
+        "Líquido",
+        "Gasoso",
+        "Plasma"
+      ],
+      "resposta": "Gasoso",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual parte do olho controla a entrada de luz?",
+      "opcoes": [
+        "Córnea",
+        "Retina",
+        "Pupila",
+        "Nervo óptico"
+      ],
+      "resposta": "Pupila",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o principal órgão do sistema respiratório humano?",
+      "opcoes": [
+        "Pulmão",
+        "Fígado",
+        "Coração",
+        "Estômago"
+      ],
+      "resposta": "Pulmão",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual órgão produz a insulina no corpo humano?",
+      "opcoes": [
+        "Pâncreas",
+        "Fígado",
+        "Coração",
+        "Estômago"
+      ],
+      "resposta": "Pâncreas",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o maior osso do corpo humano?",
+      "opcoes": [
+        "Fêmur",
+        "Tíbia",
+        "Úmero",
+        "Crânio"
+      ],
+      "resposta": "Fêmur",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o menor osso do corpo humano?",
+      "opcoes": [
+        "Estribo",
+        "Fêmur",
+        "Tíbia",
+        "Costela"
+      ],
+      "resposta": "Estribo",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantas câmaras tem o coração humano?",
+      "opcoes": [
+        "4",
+        "2",
+        "3",
+        "5"
+      ],
+      "resposta": "4",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual tipo de célula é responsável por transportar oxigênio no sangue?",
+      "opcoes": [
+        "Hemácias",
+        "Plaquetas",
+        "Leucócitos",
+        "Neurônios"
+      ],
+      "resposta": "Hemácias",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual parte do cérebro controla o equilíbrio e a coordenação motora?",
+      "opcoes": [
+        "Cerebelo",
+        "Córtex cerebral",
+        "Hipotálamo",
+        "Bulbo"
+      ],
+      "resposta": "Cerebelo",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual vitamina é essencial para a coagulação do sangue?",
+      "opcoes": [
+        "Vitamina K",
+        "Vitamina C",
+        "Vitamina D",
+        "Vitamina B12"
+      ],
+      "resposta": "Vitamina K",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o pH da água pura em condições normais?",
+      "opcoes": [
+        "7",
+        "5",
+        "9",
+        "14"
+      ],
+      "resposta": "7",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a unidade de medida da força no SI?",
+      "opcoes": [
+        "Newton",
+        "Joule",
+        "Watt",
+        "Pascal"
+      ],
+      "resposta": "Newton",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o símbolo químico do carbono?",
+      "opcoes": [
+        "C",
+        "Ca",
+        "Co",
+        "Cu"
+      ],
+      "resposta": "C",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual gás os seres humanos inalam para sobreviver?",
+      "opcoes": [
+        "Oxigênio",
+        "Nitrogênio",
+        "Gás carbônico",
+        "Hélio"
+      ],
+      "resposta": "Oxigênio",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "O que é o DNA?",
+      "opcoes": [
+        "Material genético dos seres vivos",
+        "Um tipo de proteína",
+        "Um carboidrato",
+        "Uma vitamina"
+      ],
+      "resposta": "Material genético dos seres vivos",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o processo de divisão celular que gera duas células idênticas?",
+      "opcoes": [
+        "Mitose",
+        "Meiose",
+        "Fecundação",
+        "Apoptose"
+      ],
+      "resposta": "Mitose",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos ossos tem o corpo humano adulto?",
+      "opcoes": [
+        "206",
+        "180",
+        "220",
+        "250"
+      ],
+      "resposta": "206",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a função dos glóbulos brancos?",
+      "opcoes": [
+        "Defender o corpo contra infecções",
+        "Transportar oxigênio",
+        "Coagular o sangue",
+        "Produzir insulina"
+      ],
+      "resposta": "Defender o corpo contra infecções",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a função dos rins?",
+      "opcoes": [
+        "Filtrar o sangue e produzir urina",
+        "Bombear o sangue",
+        "Produzir bile",
+        "Armazenar energia"
+      ],
+      "resposta": "Filtrar o sangue e produzir urina",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o principal componente do gás natural?",
+      "opcoes": [
+        "Metano",
+        "Propano",
+        "Hidrogênio",
+        "Oxigênio"
+      ],
+      "resposta": "Metano",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a fórmula química do sal de cozinha?",
+      "opcoes": [
+        "NaCl",
+        "H2O",
+        "CO2",
+        "HCl"
+      ],
+      "resposta": "NaCl",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a fórmula química do gás carbônico?",
+      "opcoes": [
+        "CO2",
+        "H2O",
+        "O2",
+        "CO"
+      ],
+      "resposta": "CO2",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a fórmula química da glicose?",
+      "opcoes": [
+        "C6H12O6",
+        "H2O",
+        "NaCl",
+        "CH4"
+      ],
+      "resposta": "C6H12O6",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a velocidade da luz no vácuo?",
+      "opcoes": [
+        "Cerca de 300.000 km/s",
+        "Cerca de 3.000 km/s",
+        "Cerca de 30.000 km/s",
+        "Cerca de 300 km/s"
+      ],
+      "resposta": "Cerca de 300.000 km/s",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a lei de Newton que diz que ação e reação são iguais e opostas?",
+      "opcoes": [
+        "Terceira lei",
+        "Primeira lei",
+        "Segunda lei",
+        "Lei da gravitação"
+      ],
+      "resposta": "Terceira lei",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o estado da matéria com forma e volume próprios?",
+      "opcoes": [
+        "Sólido",
+        "Líquido",
+        "Gasoso",
+        "Plasma"
+      ],
+      "resposta": "Sólido",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o planeta conhecido como 'Planeta Azul'?",
+      "opcoes": [
+        "Terra",
+        "Urano",
+        "Netuno",
+        "Marte"
+      ],
+      "resposta": "Terra",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome do cientista que formulou a teoria da relatividade?",
+      "opcoes": [
+        "Albert Einstein",
+        "Isaac Newton",
+        "Galileu Galilei",
+        "Charles Darwin"
+      ],
+      "resposta": "Albert Einstein",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome do cientista que desenvolveu a teoria da evolução?",
+      "opcoes": [
+        "Charles Darwin",
+        "Gregor Mendel",
+        "Louis Pasteur",
+        "Alexander Fleming"
+      ],
+      "resposta": "Charles Darwin",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome do cientista que descobriu a penicilina?",
+      "opcoes": [
+        "Alexander Fleming",
+        "Louis Pasteur",
+        "Robert Koch",
+        "Edward Jenner"
+      ],
+      "resposta": "Alexander Fleming",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome da partícula subatômica de carga negativa?",
+      "opcoes": [
+        "Elétron",
+        "Próton",
+        "Nêutron",
+        "Quark"
+      ],
+      "resposta": "Elétron",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome do maior órgão interno do corpo humano?",
+      "opcoes": [
+        "Fígado",
+        "Coração",
+        "Pulmão",
+        "Estômago"
+      ],
+      "resposta": "Fígado",
+      "gerado": "N"
+    }
+  ],
+  "Tecnologia": [
+    {
+      "pergunta": "O que significa a sigla CPU?",
+      "opcoes": [
+        "Unidade Central de Processamento",
+        "Central de Programas Unidos",
+        "Controle de Portas USB",
+        "Cabo Principal Universal"
+      ],
+      "resposta": "Unidade Central de Processamento",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual linguagem é usada para estilizar páginas web?",
+      "opcoes": [
+        "HTML",
+        "CSS",
+        "SQL",
+        "Python"
+      ],
+      "resposta": "CSS",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual empresa criou o sistema operacional Android?",
+      "opcoes": [
+        "Apple",
+        "Microsoft",
+        "Google",
+        "Samsung"
+      ],
+      "resposta": "Google",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos bits formam um byte?",
+      "opcoes": [
+        "4",
+        "8",
+        "16",
+        "32"
+      ],
+      "resposta": "8",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "O que significa a sigla HTML?",
+      "opcoes": [
+        "Linguagem de Marcação de Hipertexto",
+        "Hardware Técnico de Mídia Local",
+        "Host de Transferência de Memória",
+        "Ferramenta de Texto Móvel"
+      ],
+      "resposta": "Linguagem de Marcação de Hipertexto",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual sistema de controle de versão foi criado por Linus Torvalds?",
+      "opcoes": [
+        "Subversion",
+        "Git",
+        "Mercurial",
+        "CVS"
+      ],
+      "resposta": "Git",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual navegador é desenvolvido pela Microsoft?",
+      "opcoes": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "resposta": "Edge",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o protocolo seguro usado em endereços https?",
+      "opcoes": [
+        "FTP",
+        "SMTP",
+        "TLS/SSL",
+        "POP3"
+      ],
+      "resposta": "TLS/SSL",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual unidade mede a frequência de um processador?",
+      "opcoes": [
+        "Byte",
+        "Hertz",
+        "Pixel",
+        "Volt"
+      ],
+      "resposta": "Hertz",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual base numérica os computadores utilizam internamente?",
+      "opcoes": [
+        "Decimal",
+        "Binária",
+        "Octal",
+        "Romana"
+      ],
+      "resposta": "Binária",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual linguagem é conhecida como a linguagem de programação mais utilizada em ciência de dados?",
+      "opcoes": [
+        "Python",
+        "Java",
+        "PHP",
+        "Cobol"
+      ],
+      "resposta": "Python",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual linguagem foi criada por Brendan Eich e é usada no navegador?",
+      "opcoes": [
+        "JavaScript",
+        "PHP",
+        "Ruby",
+        "Java"
+      ],
+      "resposta": "JavaScript",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "O que significa a sigla SQL?",
+      "opcoes": [
+        "Structured Query Language",
+        "System Query Logic",
+        "Secure Quick Language",
+        "Software Quality Layer"
+      ],
+      "resposta": "Structured Query Language",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "O que significa a sigla USB?",
+      "opcoes": [
+        "Universal Serial Bus",
+        "United System Board",
+        "Universal Software Base",
+        "User Serial Backup"
+      ],
+      "resposta": "Universal Serial Bus",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "O que significa a sigla Wi-Fi?",
+      "opcoes": [
+        "Wireless Fidelity",
+        "Wide File",
+        "Wireless Fiber",
+        "Web Fidelity"
+      ],
+      "resposta": "Wireless Fidelity",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a função do sistema operacional?",
+      "opcoes": [
+        "Gerenciar softwares e recursos do computador",
+        "Apenas navegar na internet",
+        "Criar planilhas eletrônicas",
+        "Imprimir documentos"
+      ],
+      "resposta": "Gerenciar softwares e recursos do computador",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual empresa desenvolveu o Windows?",
+      "opcoes": [
+        "Microsoft",
+        "Apple",
+        "Google",
+        "IBM"
+      ],
+      "resposta": "Microsoft",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual empresa desenvolveu o macOS?",
+      "opcoes": [
+        "Apple",
+        "Microsoft",
+        "Linux Foundation",
+        "IBM"
+      ],
+      "resposta": "Apple",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual empresa é conhecida por criar o iPhone?",
+      "opcoes": [
+        "Apple",
+        "Samsung",
+        "Nokia",
+        "Motorola"
+      ],
+      "resposta": "Apple",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "O que é um algoritmo?",
+      "opcoes": [
+        "Sequência de passos para resolver um problema",
+        "Um tipo de hardware",
+        "Um componente de rede",
+        "Um programa antivírus"
+      ],
+      "resposta": "Sequência de passos para resolver um problema",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual estrutura de dados segue o princípio LIFO (último a entrar, primeiro a sair)?",
+      "opcoes": [
+        "Pilha",
+        "Fila",
+        "Lista",
+        "Árvore"
+      ],
+      "resposta": "Pilha",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual estrutura de dados segue o princípio FIFO (primeiro a entrar, primeiro a sair)?",
+      "opcoes": [
+        "Fila",
+        "Pilha",
+        "Grafo",
+        "Dicionário"
+      ],
+      "resposta": "Fila",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "O que significa a sigla IP?",
+      "opcoes": [
+        "Internet Protocol",
+        "Internal Program",
+        "Internet Provider",
+        "Input Process"
+      ],
+      "resposta": "Internet Protocol",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "O que significa a sigla DNS?",
+      "opcoes": [
+        "Domain Name System",
+        "Digital Network Service",
+        "Data Node System",
+        "Direct Network Storage"
+      ],
+      "resposta": "Domain Name System",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a função do firewall?",
+      "opcoes": [
+        "Proteger a rede contra acessos não autorizados",
+        "Aumentar a velocidade da internet",
+        "Armazenar arquivos na nuvem",
+        "Gerenciar impressão"
+      ],
+      "resposta": "Proteger a rede contra acessos não autorizados",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome do vírus que se espalha copiando-se em arquivos?",
+      "opcoes": [
+        "Vírus",
+        "Firewall",
+        "Antivírus",
+        "Backup"
+      ],
+      "resposta": "Vírus",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual dispositivo é responsável por conectar uma rede local à internet?",
+      "opcoes": [
+        "Roteador",
+        "Monitor",
+        "Teclado",
+        "Impressora"
+      ],
+      "resposta": "Roteador",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "O que é a computação em nuvem?",
+      "opcoes": [
+        "Uso de recursos de computação pela internet",
+        "Uso de computadores antigos",
+        "Um tipo de vírus",
+        "Armazenamento apenas local"
+      ],
+      "resposta": "Uso de recursos de computação pela internet",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome do protocolo de e-mail para envio?",
+      "opcoes": [
+        "SMTP",
+        "HTTP",
+        "FTP",
+        "POP3"
+      ],
+      "resposta": "SMTP",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome do protocolo de transferência de arquivos?",
+      "opcoes": [
+        "FTP",
+        "SMTP",
+        "HTTP",
+        "DNS"
+      ],
+      "resposta": "FTP",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a menor unidade de informação digital?",
+      "opcoes": [
+        "Bit",
+        "Byte",
+        "Megabyte",
+        "Pixel"
+      ],
+      "resposta": "Bit",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos megabytes (MB) equivalem a 1 gigabyte (GB) na convenção comum?",
+      "opcoes": [
+        "1024",
+        "100",
+        "10",
+        "1000"
+      ],
+      "resposta": "1024",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que ano foi lançado o primeiro iPhone?",
+      "opcoes": [
+        "2007",
+        "2005",
+        "2010",
+        "2003"
+      ],
+      "resposta": "2007",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome do criador do Linux?",
+      "opcoes": [
+        "Linus Torvalds",
+        "Bill Gates",
+        "Steve Jobs",
+        "Dennis Ritchie"
+      ],
+      "resposta": "Linus Torvalds",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome do criador do Facebook?",
+      "opcoes": [
+        "Mark Zuckerberg",
+        "Elon Musk",
+        "Jeff Bezos",
+        "Bill Gates"
+      ],
+      "resposta": "Mark Zuckerberg",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "O que é inteligência artificial?",
+      "opcoes": [
+        "Capacidade de máquinas simularem a inteligência humana",
+        "Um tipo de hardware",
+        "Um sistema operacional",
+        "Um protocolo de rede"
+      ],
+      "resposta": "Capacidade de máquinas simularem a inteligência humana",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual termo descreve o treinamento de modelos com grandes volumes de dados?",
+      "opcoes": [
+        "Machine Learning",
+        "Firewall",
+        "Backup",
+        "Compilação"
+      ],
+      "resposta": "Machine Learning",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a função de um compilador?",
+      "opcoes": [
+        "Traduzir código-fonte em código executável",
+        "Limpar o disco",
+        "Conectar à internet",
+        "Exibir imagens"
+      ],
+      "resposta": "Traduzir código-fonte em código executável",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "O que é o GitHub?",
+      "opcoes": [
+        "Plataforma de hospedagem de código",
+        "Um antivírus",
+        "Um navegador",
+        "Um sistema operacional"
+      ],
+      "resposta": "Plataforma de hospedagem de código",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o nome do principal navegador desenvolvido pelo Google?",
+      "opcoes": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "resposta": "Chrome",
+      "gerado": "N"
+    }
+  ],
+  "Animais e Natureza": [
+    {
+      "pergunta": "Qual é o animal terrestre mais rápido do mundo?",
+      "opcoes": [
+        "Leão",
+        "Guepardo",
+        "Antílope",
+        "Cavalo"
+      ],
+      "resposta": "Guepardo",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o maior mamífero do planeta?",
+      "opcoes": [
+        "Elefante-africano",
+        "Orca",
+        "Baleia-azul",
+        "Girafa"
+      ],
+      "resposta": "Baleia-azul",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos corações tem um polvo?",
+      "opcoes": [
+        "Um",
+        "Dois",
+        "Três",
+        "Quatro"
+      ],
+      "resposta": "Três",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual ave não consegue voar, mas é ótima nadadora?",
+      "opcoes": [
+        "Águia",
+        "Pinguim",
+        "Tucano",
+        "Coruja"
+      ],
+      "resposta": "Pinguim",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a árvore símbolo do Brasil?",
+      "opcoes": [
+        "Ipê-amarelo",
+        "Pau-brasil",
+        "Araucária",
+        "Mangueira"
+      ],
+      "resposta": "Pau-brasil",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual inseto produz mel?",
+      "opcoes": [
+        "Formiga",
+        "Vespa",
+        "Abelha",
+        "Borboleta"
+      ],
+      "resposta": "Abelha",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o maior felino das Américas?",
+      "opcoes": [
+        "Puma",
+        "Onça-pintada",
+        "Jaguatirica",
+        "Tigre"
+      ],
+      "resposta": "Onça-pintada",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual animal dorme em pé na maior parte do tempo?",
+      "opcoes": [
+        "Urso",
+        "Cavalo",
+        "Gato",
+        "Lobo"
+      ],
+      "resposta": "Cavalo",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o único mamífero capaz de voar de verdade?",
+      "opcoes": [
+        "Esquilo-voador",
+        "Morcego",
+        "Pinguim",
+        "Ornitorrinco"
+      ],
+      "resposta": "Morcego",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual animal é conhecido por mudar de cor para se camuflar?",
+      "opcoes": [
+        "Camaleão",
+        "Iguana",
+        "Jacaré",
+        "Lagartixa"
+      ],
+      "resposta": "Camaleão",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o animal mais alto do mundo?",
+      "opcoes": [
+        "Girafa",
+        "Elefante",
+        "Cavalo",
+        "Leão"
+      ],
+      "resposta": "Girafa",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o animal mais rápido na água?",
+      "opcoes": [
+        "Peixe-espada",
+        "Tubarão-branco",
+        "Golfinho",
+        "Baleia"
+      ],
+      "resposta": "Peixe-espada",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a ave mais rápida em queda livre?",
+      "opcoes": [
+        "Falcão-peregrino",
+        "Águia-real",
+        "Gavião",
+        "Andorinha"
+      ],
+      "resposta": "Falcão-peregrino",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o maior réptil do mundo?",
+      "opcoes": [
+        "Crocodilo-de-água-salgada",
+        "Jacaré-americano",
+        "Cobra-sucuri",
+        "Tartaruga-gigante"
+      ],
+      "resposta": "Crocodilo-de-água-salgada",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a maior cobra do mundo?",
+      "opcoes": [
+        "Sucuri-verde",
+        "Cobra-real",
+        "Jiboia",
+        "Mamba-negra"
+      ],
+      "resposta": "Sucuri-verde",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o animal terrestre mais forte?",
+      "opcoes": [
+        "Besouro-hércules",
+        "Elefante",
+        "Formiga",
+        "Leão"
+      ],
+      "resposta": "Besouro-hércules",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual inseto é conhecido por construir colmeias?",
+      "opcoes": [
+        "Abelha",
+        "Formiga",
+        "Mosca",
+        "Mariposa"
+      ],
+      "resposta": "Abelha",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual animal produz a carapaça dura e vive no mar?",
+      "opcoes": [
+        "Tartaruga",
+        "Golfinho",
+        "Polvo",
+        "Baleia"
+      ],
+      "resposta": "Tartaruga",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o animal símbolo da Austrália?",
+      "opcoes": [
+        "Canguru",
+        "Coala",
+        "Emu",
+        "Ornitorrinco"
+      ],
+      "resposta": "Canguru",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual ave é símbolo da paz?",
+      "opcoes": [
+        "Pomba",
+        "Águia",
+        "Coruja",
+        "Papagaio"
+      ],
+      "resposta": "Pomba",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual animal é conhecido como o 'rei da selva'?",
+      "opcoes": [
+        "Leão",
+        "Tigre",
+        "Elefante",
+        "Onça"
+      ],
+      "resposta": "Leão",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o maior peixe do mundo?",
+      "opcoes": [
+        "Tubarão-baleia",
+        "Tubarão-branco",
+        "Baleia-azul",
+        "Peixe-espada"
+      ],
+      "resposta": "Tubarão-baleia",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual mamífero marinho é conhecido por sua grande inteligência?",
+      "opcoes": [
+        "Golfinho",
+        "Tubarão",
+        "Peixe-espada",
+        "Polvo"
+      ],
+      "resposta": "Golfinho",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual animal é o mais venenoso do mundo?",
+      "opcoes": [
+        "Vespa-do-mar",
+        "Cobra-mamba",
+        "Aranha-armadeira",
+        "Escorpião"
+      ],
+      "resposta": "Vespa-do-mar",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual animal é capaz de regenerar membros perdidos?",
+      "opcoes": [
+        "Estrela-do-mar",
+        "Cavalo-marinho",
+        "Caranguejo",
+        "Tubarão"
+      ],
+      "resposta": "Estrela-do-mar",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual animal tem o olhar mais aguçado, sendo capaz de ver a quilômetros?",
+      "opcoes": [
+        "Águia",
+        "Coruja",
+        "Gato",
+        "Cavalo"
+      ],
+      "resposta": "Águia",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual animal é conhecido por dormir com um dos olhos abertos?",
+      "opcoes": [
+        "Golfinho",
+        "Leão",
+        "Tigre",
+        "Urso"
+      ],
+      "resposta": "Golfinho",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual animal é considerado o melhor amigo do homem?",
+      "opcoes": [
+        "Cachorro",
+        "Gato",
+        "Cavalo",
+        "Papagaio"
+      ],
+      "resposta": "Cachorro",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual animal tem o período de gestação mais longo entre os mamíferos?",
+      "opcoes": [
+        "Elefante",
+        "Baleia",
+        "Girafa",
+        "Rinoceronte"
+      ],
+      "resposta": "Elefante",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o animal nacional do Brasil?",
+      "opcoes": [
+        "Onça-pintada",
+        "Arara-azul",
+        "Tucano",
+        "Bicho-preguiça"
+      ],
+      "resposta": "Onça-pintada",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual ave é símbolo do Brasil?",
+      "opcoes": [
+        "Arara-azul",
+        "Tucano",
+        "Bem-te-vi",
+        "Sabiá-laranjeira"
+      ],
+      "resposta": "Sabiá-laranjeira",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a maior espécie de felino do mundo?",
+      "opcoes": [
+        "Tigre-siberiano",
+        "Leão-africano",
+        "Onça-pintada",
+        "Leopardo"
+      ],
+      "resposta": "Tigre-siberiano",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual animal marinho possui oito braços?",
+      "opcoes": [
+        "Polvo",
+        "Lula",
+        "Água-viva",
+        "Caranguejo"
+      ],
+      "resposta": "Polvo",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o único animal que não pode piscar?",
+      "opcoes": [
+        "Estrela-do-mar",
+        "Cobra",
+        "Águia",
+        "Gato"
+      ],
+      "resposta": "Estrela-do-mar",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual animal é conhecido por sua habilidades de construir diques?",
+      "opcoes": [
+        "Castor",
+        "Lontra",
+        "Capivara",
+        "Rato"
+      ],
+      "resposta": "Castor",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual animal é o maior roedor do mundo?",
+      "opcoes": [
+        "Capivara",
+        "Castor",
+        "Lontra",
+        "Porco-espinho"
+      ],
+      "resposta": "Capivara",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o animal com o canto mais alto do mundo?",
+      "opcoes": [
+        "Baleia-azul",
+        "Elefante",
+        "Leão",
+        "Golfinho"
+      ],
+      "resposta": "Baleia-azul",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual animal é famoso por imitar a voz humana?",
+      "opcoes": [
+        "Papagaio",
+        "Corvo",
+        "Pomba",
+        "Pinguim"
+      ],
+      "resposta": "Papagaio",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual animal é o principal polinizador das plantas?",
+      "opcoes": [
+        "Abelha",
+        "Joaninha",
+        "Formiga",
+        "Aranha"
+      ],
+      "resposta": "Abelha",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual planta é famosa por capturar insetos?",
+      "opcoes": [
+        "Dionaea muscipula",
+        "Rosa",
+        "Samambaia",
+        "Cacto"
+      ],
+      "resposta": "Dionaea muscipula",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é o animal mais veloz em terra firme?",
+      "opcoes": [
+        "Guepardo",
+        "Leão",
+        "Cavalo",
+        "Antílope"
+      ],
+      "resposta": "Guepardo",
+      "gerado": "N"
+    }
+  ],
+  "Esportes": [
+    {
+      "pergunta": "Quantos jogadores de cada time iniciam uma partida de futebol?",
+      "opcoes": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "resposta": "11",
+      "gerado": "S"
+    },
+    {
+      "pergunta": "Quantas vezes o Brasil venceu a Copa do Mundo masculina?",
+      "opcoes": [
+        "Quatro",
+        "Cinco",
+        "Seis",
+        "Sete"
+      ],
+      "resposta": "Cinco",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em qual esporte se usa o termo 'slam dunk'?",
+      "opcoes": [
+        "Vôlei",
+        "Basquete",
+        "Tênis",
+        "Beisebol"
+      ],
+      "resposta": "Basquete",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "De quantos em quantos anos acontecem os Jogos Olímpicos de Verão?",
+      "opcoes": [
+        "Dois",
+        "Três",
+        "Quatro",
+        "Cinco"
+      ],
+      "resposta": "Quatro",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos pontos vale um toque de três pontos no basquete?",
+      "opcoes": [
+        "Dois",
+        "Três",
+        "Quatro",
+        "Cinco"
+      ],
+      "resposta": "Três",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual país inventou o futebol moderno?",
+      "opcoes": [
+        "Brasil",
+        "França",
+        "Inglaterra",
+        "Alemanha"
+      ],
+      "resposta": "Inglaterra",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que esporte se destaca a ginasta Rebeca Andrade?",
+      "opcoes": [
+        "Natação",
+        "Ginástica artística",
+        "Atletismo",
+        "Judô"
+      ],
+      "resposta": "Ginástica artística",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos sets são necessários para vencer um jogo comum de vôlei?",
+      "opcoes": [
+        "Dois",
+        "Três",
+        "Quatro",
+        "Cinco"
+      ],
+      "resposta": "Três",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a cor da faixa mais alta tradicional no judô?",
+      "opcoes": [
+        "Verde",
+        "Marrom",
+        "Preta",
+        "Azul"
+      ],
+      "resposta": "Preta",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos quilômetros tem uma maratona oficial aproximadamente?",
+      "opcoes": [
+        "21 km",
+        "30 km",
+        "42 km",
+        "50 km"
+      ],
+      "resposta": "42 km",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos jogadores tem um time de futebol em campo?",
+      "opcoes": [
+        "11",
+        "10",
+        "12",
+        "9"
+      ],
+      "resposta": "11",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quanto tempo dura uma partida oficial de futebol?",
+      "opcoes": [
+        "90 minutos",
+        "80 minutos",
+        "100 minutos",
+        "60 minutos"
+      ],
+      "resposta": "90 minutos",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Como se chama a competição de clubes mais importante da Europa?",
+      "opcoes": [
+        "Liga dos Campeões",
+        "Copa do Mundo",
+        "Libertadores",
+        "Premier League"
+      ],
+      "resposta": "Liga dos Campeões",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual seleção venceu a Copa do Mundo de 2022?",
+      "opcoes": [
+        "Argentina",
+        "França",
+        "Brasil",
+        "Alemanha"
+      ],
+      "resposta": "Argentina",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quem é o maior artilheiro da história da seleção brasileira masculina?",
+      "opcoes": [
+        "Neymar",
+        "Pelé",
+        "Ronaldo",
+        "Romário"
+      ],
+      "resposta": "Neymar",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em qual esporte se usa taco e bola?",
+      "opcoes": [
+        "Beisebol",
+        "Basquete",
+        "Futebol",
+        "Vôlei"
+      ],
+      "resposta": "Beisebol",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos pontos vale uma cesta de lance livre no basquete?",
+      "opcoes": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "resposta": "1",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos jogadores tem um time de vôlei em quadra?",
+      "opcoes": [
+        "6",
+        "5",
+        "7",
+        "4"
+      ],
+      "resposta": "6",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos jogadores tem um time de basquete em quadra?",
+      "opcoes": [
+        "5",
+        "6",
+        "7",
+        "4"
+      ],
+      "resposta": "5",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quanto tempo dura um tempo regulamentar de uma partida de basquete na NBA?",
+      "opcoes": [
+        "12 minutos",
+        "10 minutos",
+        "15 minutos",
+        "8 minutos"
+      ],
+      "resposta": "12 minutos",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual superfície é usada nas quadras de tênis em Wimbledon?",
+      "opcoes": [
+        "Grama",
+        "Saibro",
+        "Piso duro",
+        "Areia"
+      ],
+      "resposta": "Grama",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em qual esporte se usa o termo 'birdie'?",
+      "opcoes": [
+        "Golfe",
+        "Tênis",
+        "Futebol",
+        "Natação"
+      ],
+      "resposta": "Golfe",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Que estilo de natação é o mais rápido?",
+      "opcoes": [
+        "Livre",
+        "Peito",
+        "Costas",
+        "Borboleta"
+      ],
+      "resposta": "Livre",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantas medalhas de ouro Rebeca Andrade conquistou até os Jogos de 2024?",
+      "opcoes": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "resposta": "3",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quem é considerado o maior jogador de basquete da história?",
+      "opcoes": [
+        "Michael Jordan",
+        "LeBron James",
+        "Kobe Bryant",
+        "Magic Johnson"
+      ],
+      "resposta": "Michael Jordan",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em qual país foram realizados os Jogos Olímpicos de 2016?",
+      "opcoes": [
+        "Brasil",
+        "China",
+        "Reino Unido",
+        "Japão"
+      ],
+      "resposta": "Brasil",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual país sediou a Copa do Mundo de 2014?",
+      "opcoes": [
+        "Brasil",
+        "Alemanha",
+        "Rússia",
+        "África do Sul"
+      ],
+      "resposta": "Brasil",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual esporte é conhecido como 'o esporte rei' no Brasil?",
+      "opcoes": [
+        "Futebol",
+        "Vôlei",
+        "Basquete",
+        "Futsal"
+      ],
+      "resposta": "Futebol",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em que esporte se usa luvas e se luta em um ringue?",
+      "opcoes": [
+        "Boxe",
+        "Judô",
+        "Natação",
+        "Tênis"
+      ],
+      "resposta": "Boxe",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em qual esporte se usa florete, espada ou sabre?",
+      "opcoes": [
+        "Esgrima",
+        "Arco e flecha",
+        "Levantamento de peso",
+        "Ciclismo"
+      ],
+      "resposta": "Esgrima",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual modalidade combina natação, ciclismo e corrida?",
+      "opcoes": [
+        "Triatlo",
+        "Pentatlo",
+        "Decatlo",
+        "Maratona"
+      ],
+      "resposta": "Triatlo",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual é a distância oficial da maratona?",
+      "opcoes": [
+        "42,195 km",
+        "42 km",
+        "40 km",
+        "45 km"
+      ],
+      "resposta": "42,195 km",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual seleção venceu mais Copas do Mundo masculina?",
+      "opcoes": [
+        "Brasil",
+        "Alemanha",
+        "Itália",
+        "Argentina"
+      ],
+      "resposta": "Brasil",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em qual esporte se realizam os torneios do Grand Slam?",
+      "opcoes": [
+        "Tênis",
+        "Golfe",
+        "Vôlei",
+        "Basquete"
+      ],
+      "resposta": "Tênis",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Quantos anéis tem a bandeira olímpica?",
+      "opcoes": [
+        "5",
+        "4",
+        "6",
+        "3"
+      ],
+      "resposta": "5",
+      "gerado": "S"
+    },
+    {
+      "pergunta": "Qual é a cor do cartão que expulsa um jogador de futebol?",
+      "opcoes": [
+        "Vermelho",
+        "Amarelo",
+        "Azul",
+        "Verde"
+      ],
+      "resposta": "Vermelho",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual país venceu a Copa do Mundo de 2018?",
+      "opcoes": [
+        "França",
+        "Croácia",
+        "Alemanha",
+        "Brasil"
+      ],
+      "resposta": "França",
+      "gerado": "S"
+    },
+    {
+      "pergunta": "Qual jogador brasileiro é conhecido como 'Fenômeno'?",
+      "opcoes": [
+        "Ronaldo",
+        "Romário",
+        "Ronaldinho Gaúcho",
+        "Kaká"
+      ],
+      "resposta": "Ronaldo",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Em qual esporte se usa o termo 'home run'?",
+      "opcoes": [
+        "Beisebol",
+        "Futebol americano",
+        "Tênis",
+        "Rugby"
+      ],
+      "resposta": "Beisebol",
+      "gerado": "N"
+    },
+    {
+      "pergunta": "Qual esporte é jogado com uma bola oval?",
+      "opcoes": [
+        "Futebol americano",
+        "Futebol",
+        "Vôlei",
+        "Basquete"
+      ],
+      "resposta": "Futebol americano",
+      "gerado": "N"
+    }
+  ]
+}

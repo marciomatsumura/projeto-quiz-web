@@ -1,32 +1,35 @@
 [
   {
-    "pergunta": "Qual é a capital do Brasil?",
+    "pergunta": "Qual país venceu a Copa do Mundo de 2018?",
     "opcoes": [
-      "São Paulo",
-      "Brasília",
-      "Rio de Janeiro",
-      "Salvador"
+      "Brasil",
+      "Alemanha",
+      "França",
+      "Croácia"
     ],
-    "resposta": "Brasília"
+    "resposta": "França",
+    "categoria": "Esportes"
   },
   {
-    "pergunta": "Quanto é cinco mais sete?",
+    "pergunta": "Quantos anéis tem a bandeira olímpica?",
     "opcoes": [
-      "10",
-      "11",
-      "12",
-      "13"
+      "4",
+      "6",
+      "3",
+      "5"
     ],
-    "resposta": "12"
+    "resposta": "5",
+    "categoria": "Esportes"
   },
-{
-  "pergunta": "Qual dos seguintes animais pertence à ordem dos primatas?",
-  "opcoes": [
-    "Chimpanzé",
-    "Leão",
-    "Elefante",
-    "Golfinho"
-  ],
-  "resposta": "Chimpanzé"
-}
+  {
+    "pergunta": "Quantos jogadores de cada time iniciam uma partida de futebol?",
+    "opcoes": [
+      "11",
+      "9",
+      "12",
+      "10"
+    ],
+    "resposta": "11",
+    "categoria": "Esportes"
+  }
 ]

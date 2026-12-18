@@ -1,0 +1,17 @@
+{
+  "name": "quiz-gravacao",
+  "private": true,
+  "description": "Gera perguntas, substitui perguntas.json e grava o quiz em MP4 na pasta Vídeos do Windows",
+  "scripts": {
+    "gerar": "node gerar-e-gravar.js",
+    "gravar": "node gravar.js",
+    "gravar:manter": "node gerar-e-gravar.js --manter",
+    "gravar:aleatorio": "node gerar-e-gravar.js --aleatorio",
+    "popular": "node popular-banco.js",
+    "resetar": "node gerar-e-gravar.js --resetar-gerados"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "playwright-core": "^1.50.0"
+  }
+}

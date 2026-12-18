@@ -1,455 +1,469 @@
+const params = new URLSearchParams(window.location.search);
+const TEMA = (params.get("tema") || "").trim();
+const FUNDO_PARAM = (params.get("fundo") || "").trim();
+const TEMPO_PERGUNTA = Math.max(3, Number(params.get("tempo")) || 20);
+const AUTO_INICIAR = params.get("auto") !== "0";
+const LETRAS = ["A", "B", "C", "D"];
+
 let quizData = [];
 let currentQuestion = 0;
-let score = 0;
-let timeLeft = 20;
+let timeLeft = TEMPO_PERGUNTA;
 let timer = null;
+let vozSelecionada = null;
+let iniciado = false;
+let filaAtualId = 0;
+let quizCategoriaUnica = "";
 
+window.__quizFinalizado = false;
+window.__vozAtual = "";
+window.__fundoAtual = "background/fundo.jpg";
+window.__falas = [];
+
+const bgImageEl = document.getElementById("bgImage");
+const introScreen = document.getElementById("introScreen");
+const introThemeEl = document.getElementById("introTheme");
+const quizArea = document.getElementById("quizArea");
+const outroScreen = document.getElementById("outroScreen");
+const themeBadge = document.getElementById("themeBadge");
+const questionCounter = document.getElementById("questionCounter");
+const timerLabelEl = document.getElementById("timerLabel");
+const timerBadgeEl = document.getElementById("timerBadge");
+const timerEl = document.getElementById("timer");
+const progressBar = document.getElementById("progressBar");
 const questionEl = document.getElementById("question");
 const optionsEl = document.getElementById("options");
-const timerEl = document.getElementById("timer");
 const infoEl = document.getElementById("info");
-const progressBar = document.getElementById("progressBar");
+const stepDotsEl = document.getElementById("stepDots");
+
+if (TEMA) {
+    introThemeEl.textContent = TEMA;
+    themeBadge.textContent = TEMA;
+    themeBadge.hidden = false;
+} else {
+    introThemeEl.textContent = "Teste seus conhecimentos";
+}
+
+timerEl.textContent = TEMPO_PERGUNTA;
 
 /* =======================
-   VOZES
+   IMAGEM DE FUNDO ALEATÓRIA
 ======================= */
 
-let vozesDisponiveis = [];
-let vozSelecionada = null;
+function definirImagemFundo(caminhoRelativo) {
+    if (!bgImageEl || !caminhoRelativo) return;
+    const seguro = caminhoRelativo.replace(/"/g, "%22");
+    bgImageEl.style.backgroundImage = `url("${seguro}")`;
+    window.__fundoAtual = caminhoRelativo;
+}
 
-function carregarListaVozes() {
+async function aplicarImagemFundo() {
+    if (FUNDO_PARAM) {
+        definirImagemFundo(FUNDO_PARAM);
+        return;
+    }
 
-    const select =
-        document.getElementById("voiceSelect");
+    try {
+        const resp = await fetch("api/fundos", { cache: "no-store" });
+        if (!resp.ok) return;
+        const lista = await resp.json();
+        if (!Array.isArray(lista) || !lista.length) return;
 
-    if (!select) return;
-
-    const vozes =
-        speechSynthesis.getVoices();
-
-    if (!vozes.length) return;
-
-    vozesDisponiveis =
-        vozes.filter(
-            voz =>
-                voz.lang.toLowerCase() === "pt-br"
-        );
-
-    select.innerHTML = "";
-
-    vozesDisponiveis.forEach(
-        (voz, index) => {
-
-            const option =
-                document.createElement("option");
-
-            option.value = index;
-            option.textContent = voz.name;
-
-            select.appendChild(option);
-
-            if (
-                voz.name
-                    .toLowerCase()
-                    .includes("francisca")
-            ) {
-
-                option.selected = true;
-                vozSelecionada = voz;
-            }
+        let ultimo = "";
+        try {
+            ultimo = localStorage.getItem("quiz_ultimo_fundo") || "";
+        } catch {
+            ultimo = "";
         }
-    );
 
-    console.log(
-        "Vozes PT-BR carregadas:",
-        vozesDisponiveis
-    );
-}
-
-speechSynthesis.onvoiceschanged =
-    carregarListaVozes;
-
-window.addEventListener(
-    "load",
-    () => {
-
-        setTimeout(
-            carregarListaVozes,
-            500
-        );
-
-        setTimeout(
-            carregarListaVozes,
-            1500
-        );
-
-        setTimeout(
-            carregarListaVozes,
-            3000
-        );
+        const candidatas = lista.length > 1 ? lista.filter(nome => nome !== ultimo) : lista;
+        const escolhida = candidatas[Math.floor(Math.random() * candidatas.length)];
+        if (escolhida) {
+            try {
+                localStorage.setItem("quiz_ultimo_fundo", escolhida);
+            } catch {
+                // Ignora se armazenamento local estiver bloqueado
+            }
+            definirImagemFundo(`background/${encodeURIComponent(escolhida)}`);
+        }
+    } catch {
+        // Mantém o background/fundo.jpg padrão do CSS
     }
-);
-
-function falar(texto) {
-
-    speechSynthesis.cancel();
-
-    const fala =
-        new SpeechSynthesisUtterance(texto);
-
-    fala.lang = "pt-BR";
-    fala.rate = 0.95;
-    fala.pitch = 1;
-    fala.volume = 1;
-
-    if (vozSelecionada) {
-        fala.voice =
-            vozSelecionada;
-    }
-
-    speechSynthesis.speak(fala);
 }
 
 /* =======================
-   TESTAR VOZ
+   VOZ AUTOMÁTICA (PT-BR)
 ======================= */
 
-document
-    .getElementById("testVoiceBtn")
-    ?.addEventListener("click", () => {
+function selecionarMelhorVoz() {
+    const vozes = speechSynthesis.getVoices();
+    if (!vozes.length) return null;
 
-        const indice =
-            document.getElementById(
-                "voiceSelect"
-            ).value;
+    const ptBR = vozes.filter(v => v.lang.toLowerCase() === "pt-br");
+    const candidatas = ptBR.length ? ptBR : vozes.filter(v => v.lang.toLowerCase().startsWith("pt"));
 
-        vozSelecionada =
-            vozesDisponiveis[indice];
+    const escolhida =
+        candidatas.find(v => v.name.toLowerCase().includes("francisca")) ||
+        candidatas.find(v => v.name.toLowerCase().includes("antonio")) ||
+        candidatas.find(v => v.name.toLowerCase().includes("thalita")) ||
+        candidatas[0] ||
+        null;
 
-        falar(
-            "Olá. Eu sou a voz utilizada neste quiz."
-        );
+    if (escolhida) {
+        vozSelecionada = escolhida;
+        window.__vozAtual = escolhida.name;
+    }
+
+    return escolhida;
+}
+
+speechSynthesis.onvoiceschanged = selecionarMelhorVoz;
+
+function falarFila(itens, aoTerminar) {
+    const id = ++filaAtualId;
+    try {
+        speechSynthesis.cancel();
+    } catch {
+        // Ignora erro de cancelamento
+    }
+
+    let indice = 0;
+
+    function proximo() {
+        if (id !== filaAtualId) return;
+
+        if (indice >= itens.length) {
+            if (typeof aoTerminar === "function") aoTerminar();
+            return;
+        }
+
+        const item = typeof itens[indice] === "string" ? { texto: itens[indice] } : itens[indice];
+        indice++;
+
+        if (typeof item.aoIniciar === "function") {
+            item.aoIniciar();
+        }
+
+        window.__falas.push(item.texto);
+
+        let avancou = false;
+        let timeoutId = null;
+        const avancar = () => {
+            if (avancou || id !== filaAtualId) return;
+            avancou = true;
+            if (timeoutId) clearTimeout(timeoutId);
+            const pausa = item.pausaDepois || 0;
+            if (pausa > 0) setTimeout(proximo, pausa);
+            else proximo();
+        };
+
+        // Timeout de segurança proporcional ao tamanho da frase
+        const limiteMs = Math.max(4000, item.texto.length * 140);
+        timeoutId = setTimeout(avancar, limiteMs);
+
+        try {
+            const fala = new SpeechSynthesisUtterance(item.texto);
+            fala.lang = "pt-BR";
+            fala.rate = 0.98;
+            fala.pitch = 1;
+            fala.volume = 1;
+
+            if (!vozSelecionada) selecionarMelhorVoz();
+            if (vozSelecionada) fala.voice = vozSelecionada;
+
+            fala.onend = avancar;
+            fala.onerror = avancar;
+
+            speechSynthesis.speak(fala);
+        } catch {
+            clearTimeout(timeoutId);
+            setTimeout(avancar, Math.max(1200, item.texto.length * 45));
+        }
+    }
+
+    proximo();
+}
+
+/* =======================
+   CENAS E INDICADORES
+======================= */
+
+function mostrarCena(cena) {
+    introScreen.classList.remove("is-active");
+    quizArea.classList.remove("is-active");
+    outroScreen.classList.remove("is-active");
+
+    void cena.offsetWidth;
+    cena.classList.add("is-active");
+}
+
+function atualizarIndicadores(indiceAtivo) {
+    stepDotsEl.innerHTML = "";
+    quizData.forEach((_, idx) => {
+        const dot = document.createElement("span");
+        dot.className = "step-dot";
+        if (idx < indiceAtivo) dot.classList.add("is-done");
+        else if (idx === indiceAtivo) dot.classList.add("is-active");
+        stepDotsEl.appendChild(dot);
     });
+}
+
+function destacarOpcaoFalada(indiceOpcao) {
+    const cards = document.querySelectorAll(".option-card");
+    cards.forEach((card, i) => {
+        card.classList.toggle("is-speaking", i === indiceOpcao);
+    });
+}
+
+function limparDestaqueFalado() {
+    document.querySelectorAll(".option-card.is-speaking").forEach(card => {
+        card.classList.remove("is-speaking");
+    });
+}
+
+function aplicarEstadoEspera() {
+    timerLabelEl.textContent = "OUÇA AS OPÇÕES";
+    timerEl.textContent = TEMPO_PERGUNTA;
+    timerBadgeEl.classList.remove("is-warning", "is-danger");
+    timerBadgeEl.classList.add("is-waiting");
+    progressBar.classList.remove("is-warning", "is-danger");
+    progressBar.classList.add("is-waiting");
+    progressBar.style.transition = "none";
+    progressBar.style.width = "100%";
+    void progressBar.offsetWidth;
+}
+
+function aplicarEstadoTempo(segundos) {
+    timerBadgeEl.classList.remove("is-waiting", "is-warning", "is-danger");
+    progressBar.classList.remove("is-waiting", "is-warning", "is-danger");
+
+    const fracao = segundos / TEMPO_PERGUNTA;
+    if (fracao <= 0.25) {
+        timerBadgeEl.classList.add("is-danger");
+        progressBar.classList.add("is-danger");
+    } else if (fracao <= 0.5) {
+        timerBadgeEl.classList.add("is-warning");
+        progressBar.classList.add("is-warning");
+    }
+}
 
 /* =======================
    PERGUNTAS
 ======================= */
 
 async function carregarPerguntas() {
-
-    try {
-
-        const response =
-            await fetch("perguntas.json");
-
-        quizData =
-            await response.json();
-
-        loadQuestion();
-
-    } catch (erro) {
-
-        console.error(erro);
-
-        questionEl.innerHTML =
-            "Erro ao carregar perguntas";
-
-        infoEl.innerHTML =
-            "Utilize localhost para executar o projeto";
+    const response = await fetch("perguntas.json", { cache: "no-store" });
+    if (!response.ok) {
+        throw new Error(`HTTP ${response.status}`);
     }
+    const dados = await response.json();
+    if (!Array.isArray(dados) || !dados.length) {
+        throw new Error("perguntas.json está vazio ou inválido.");
+    }
+    return dados;
 }
 
-/* =======================
-   QUIZ
-======================= */
-
 function loadQuestion() {
-
     clearInterval(timer);
 
-    if (
-        currentQuestion >=
-        quizData.length
-    ) {
-
+    if (currentQuestion >= quizData.length) {
         finalizarQuiz();
         return;
     }
 
-    const q =
-        quizData[currentQuestion];
+    const q = quizData[currentQuestion];
+    const categoriaAtual = (q.categoria || TEMA || "").trim();
 
-    questionEl.textContent =
-        q.pergunta;
+    if (categoriaAtual) {
+        themeBadge.textContent = categoriaAtual;
+        themeBadge.hidden = false;
+    } else {
+        themeBadge.hidden = true;
+    }
 
-    optionsEl.innerHTML = "";
+    questionCounter.hidden = false;
+    questionCounter.textContent = `${currentQuestion + 1} / ${quizData.length}`;
+    atualizarIndicadores(currentQuestion);
 
+    questionEl.textContent = q.pergunta;
+    infoEl.hidden = true;
     infoEl.textContent = "";
 
-    q.opcoes.forEach(opcao => {
+    optionsEl.innerHTML = "";
+    q.opcoes.forEach((opcao, index) => {
+        const card = document.createElement("div");
+        card.className = "option-card";
+        card.dataset.valor = opcao;
 
-        const btn =
-            document.createElement("button");
+        const letra = document.createElement("span");
+        letra.className = "option-letter";
+        letra.textContent = LETRAS[index] || String(index + 1);
 
-        btn.className =
-            "option";
+        const texto = document.createElement("span");
+        texto.className = "option-text";
+        texto.textContent = opcao;
 
-        btn.textContent =
-            opcao;
+        const check = document.createElement("span");
+        check.className = "option-check";
+        check.textContent = "✓";
 
-        btn.onclick = () => {
-
-            responder(opcao);
-
-        };
-
-        optionsEl.appendChild(btn);
-
+        card.append(letra, texto, check);
+        optionsEl.appendChild(card);
     });
 
-    startTimer();
+    aplicarEstadoEspera();
+    mostrarCena(quizArea);
+
+    const fila = [];
+    if (categoriaAtual && !quizCategoriaUnica) {
+        fila.push({ texto: `Categoria: ${categoriaAtual}.`, pausaDepois: 250 });
+    }
+    fila.push({ texto: q.pergunta, pausaDepois: 300 });
+    q.opcoes.forEach((op, i) => {
+        fila.push({
+            texto: `Letra ${LETRAS[i] || i + 1}. ${op}`,
+            aoIniciar: () => destacarOpcaoFalada(i),
+            pausaDepois: 200,
+        });
+    });
 
     setTimeout(() => {
-
-        falar(
-            q.pergunta +
-            ". Opção um. " + q.opcoes[0] +
-            ". Opção dois. " + q.opcoes[1] +
-            ". Opção três. " + q.opcoes[2] +
-            ". Opção quatro. " + q.opcoes[3]
-        );
-
-    }, 500);
+        falarFila(fila, () => {
+            limparDestaqueFalado();
+            startTimer();
+        });
+    }, 350);
 }
 
 function startTimer() {
+    clearInterval(timer);
+    timeLeft = TEMPO_PERGUNTA;
+    timerLabelEl.textContent = "RESPONDA EM";
+    timerEl.textContent = timeLeft;
+    aplicarEstadoTempo(timeLeft);
 
-    timeLeft = 20;
-
-    timerEl.textContent =
-        timeLeft;
-
-    progressBar.style.width =
-        "100%";
+    progressBar.style.transition = "none";
+    progressBar.style.width = "100%";
+    void progressBar.offsetWidth;
+    progressBar.style.transition = "width 1s linear, background 0.35s ease";
 
     timer = setInterval(() => {
-
         timeLeft--;
-
-        timerEl.textContent =
-            timeLeft;
-
-        progressBar.style.width =
-            (timeLeft / 20) * 100 + "%";
+        const exibido = Math.max(0, timeLeft);
+        timerEl.textContent = exibido;
+        progressBar.style.width = `${(exibido / TEMPO_PERGUNTA) * 100}%`;
+        aplicarEstadoTempo(exibido);
 
         if (timeLeft <= 0) {
-
             clearInterval(timer);
-
             mostrarRespostaCorreta();
         }
-
     }, 1000);
 }
 
-function responder(opcaoEscolhida) {
-
-    clearInterval(timer);
-
-    const pergunta =
-        quizData[currentQuestion];
-
-    const botoes =
-        document.querySelectorAll(".option");
-
-    botoes.forEach(botao => {
-
-        botao.disabled = true;
-
-        if (
-            botao.textContent ===
-            pergunta.resposta
-        ) {
-
-            botao.classList.add(
-                "correct"
-            );
-        }
-
-        if (
-            botao.textContent ===
-            opcaoEscolhida &&
-            opcaoEscolhida !==
-            pergunta.resposta
-        ) {
-
-            botao.classList.add(
-                "wrong"
-            );
-        }
-
-    });
-
-    if (
-        opcaoEscolhida ===
-        pergunta.resposta
-    ) {
-
-        score++;
-
-        infoEl.textContent =
-            "✅ Correto";
-
-        falar(
-            "Resposta correta"
-        );
-
-    } else {
-
-        infoEl.textContent =
-            "❌ Resposta incorreta";
-
-        falar(
-            "Resposta incorreta. A correta é " +
-            pergunta.resposta
-        );
-    }
-
-    setTimeout(() => {
-
-        currentQuestion++;
-
-        loadQuestion();
-
-    }, 3000);
-}
-
 function mostrarRespostaCorreta() {
+    limparDestaqueFalado();
+    const pergunta = quizData[currentQuestion];
+    const cards = document.querySelectorAll(".option-card");
 
-    const pergunta =
-        quizData[currentQuestion];
-
-    const botoes =
-        document.querySelectorAll(".option");
-
-    botoes.forEach(botao => {
-
-        botao.disabled = true;
-
-        if (
-            botao.textContent ===
-            pergunta.resposta
-        ) {
-
-            botao.classList.add(
-                "correct"
-            );
+    let letraCorreta = "";
+    cards.forEach((card, index) => {
+        if (card.dataset.valor === pergunta.resposta) {
+            card.classList.add("correct");
+            letraCorreta = LETRAS[index] || "";
+        } else {
+            card.classList.add("dimmed");
         }
-
     });
 
-    infoEl.textContent =
-        "⏳ Tempo esgotado";
+    timerLabelEl.textContent = "TEMPO ESGOTADO";
+    infoEl.textContent = letraCorreta
+        ? `Resposta correta: ${letraCorreta} — ${pergunta.resposta}`
+        : `Resposta correta: ${pergunta.resposta}`;
+    infoEl.hidden = false;
 
-    falar(
-        "Tempo esgotado. A resposta correta é " +
-        pergunta.resposta
-    );
+    const frase = letraCorreta
+        ? `Tempo esgotado! A resposta correta é letra ${letraCorreta}, ${pergunta.resposta}.`
+        : `Tempo esgotado! A resposta correta é ${pergunta.resposta}.`;
 
-    setTimeout(() => {
-
+    falarFila([{ texto: frase, pausaDepois: 1500 }], () => {
         currentQuestion++;
-
         loadQuestion();
-
-    }, 4000);
+    });
 }
 
 function finalizarQuiz() {
-
     clearInterval(timer);
+    questionCounter.hidden = true;
+    atualizarIndicadores(quizData.length);
+    mostrarCena(outroScreen);
 
-   /* questionEl.innerHTML =
-        `🏆 Você acertou ${score} de ${quizData.length}`;*/
-
-    optionsEl.innerHTML = "";
-
-  /*  infoEl.innerHTML =*/
-        '<button id="reiniciar" class="option">Jogar novamente</button>';
-
-    falar(
-        `Fim do quiz. Quantas você acertou?`
-        /*`Fim do quiz. Você acertou ${score} de ${quizData.length}`*/
+    falarFila(
+        [{ texto: "Fim do quiz! Quantas você acertou? Comente o seu resultado!", pausaDepois: 1200 }],
+        () => {
+            window.__quizFinalizado = true;
+        }
     );
-
-    document
-        .getElementById(
-            "reiniciar"
-        )
-        .addEventListener(
-            "click",
-            () => {
-
-                currentQuestion = 0;
-                score = 0;
-
-                loadQuestion();
-            }
-        );
 }
 
 /* =======================
-   INICIAR
+   INICIALIZAÇÃO
 ======================= */
 
-document
-    .getElementById("startBtn")
-    .addEventListener(
-        "click",
-        async () => {
+async function iniciarQuiz() {
+    if (iniciado) return;
+    iniciado = true;
+    window.__quizFinalizado = false;
+    selecionarMelhorVoz();
+    await aplicarImagemFundo();
 
-            const indice =
-                document.getElementById(
-                    "voiceSelect"
-                ).value;
-
-            vozSelecionada =
-                vozesDisponiveis[indice];
-
-            speechSynthesis.speak(
-                new SpeechSynthesisUtterance(" ")
-            );
-
-            document
-                .getElementById(
-                    "startScreen"
-                )
-                .style.display = "none";
-
-            document
-                .getElementById(
-                    "quizArea"
-                )
-                .style.display = "block";
-
-            setTimeout(() => {
-
-              carregarPerguntas();
-
-            }, 2000);
-        }
-    );
-	
-document.addEventListener("keydown", (event) => {
-
-    if (
-        event.key === "Enter" &&
-        document.getElementById("startScreen").style.display !== "none"
-    ) {
-
-        document
-            .getElementById("startBtn")
-            .click();
+    try {
+        quizData = await carregarPerguntas();
+    } catch (erro) {
+        console.error(erro);
+        introThemeEl.textContent = "Erro ao carregar perguntas.json";
+        window.__quizFinalizado = true;
+        return;
     }
 
-});	
+    const categoriasDistintas = [
+        ...new Set(quizData.map(q => (q.categoria || "").trim()).filter(Boolean)),
+    ];
+
+    let tituloIntro = TEMA || "Teste seus conhecimentos";
+    let fraseIntro = TEMA
+        ? `Quiz de ${TEMA}! Você consegue acertar todas?`
+        : "Quiz! Você consegue acertar todas?";
+
+    if (categoriasDistintas.length === 1) {
+        quizCategoriaUnica = categoriasDistintas[0];
+        tituloIntro = quizCategoriaUnica;
+        themeBadge.textContent = quizCategoriaUnica;
+        themeBadge.hidden = false;
+        fraseIntro = `Quiz de ${quizCategoriaUnica}! Você consegue acertar todas?`;
+    } else if (categoriasDistintas.length > 1) {
+        quizCategoriaUnica = "";
+        tituloIntro = TEMA || "Quiz Variado";
+        fraseIntro = "Quiz variado com várias categorias! Você consegue acertar todas?";
+    } else if (TEMA) {
+        quizCategoriaUnica = TEMA;
+    }
+
+    introThemeEl.textContent = tituloIntro;
+    atualizarIndicadores(-1);
+    mostrarCena(introScreen);
+
+    falarFila([{ texto: fraseIntro, pausaDepois: 600 }], () => {
+        loadQuestion();
+    });
+}
+
+window.__iniciarQuiz = iniciarQuiz;
+window.__selecionarMelhorVoz = selecionarMelhorVoz;
+
+window.addEventListener("load", async () => {
+    selecionarMelhorVoz();
+    await aplicarImagemFundo();
+    if (AUTO_INICIAR) {
+        setTimeout(iniciarQuiz, 900);
+    }
+});
